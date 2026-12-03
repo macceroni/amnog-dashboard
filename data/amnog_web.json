@@ -1,9 +1,9 @@
 {
   "schema_version": "1.1",
-  "generated_at": "2026-11-28T23:24:43Z",
+  "generated_at": "2026-12-03T05:45:46Z",
   "source": "G-BA AIS-XML",
-  "count_verfahren": 1067,
-  "count_patientengruppen": 1752,
+  "count_verfahren": 1063,
+  "count_patientengruppen": 1749,
   "verfahren": [
     {
       "id_be": "3",
@@ -399,12 +399,12 @@
           "awg_beschluss": "Zur Prophylaxe venöser Thromboembolien (VTE) bei erwachsenen Patienten nach elektiven Hüft- oder Kniegelenksersatzoperationen.",
           "icd_codes": [
             {
-              "code": "Z98.8",
-              "name": "Sonstige näher bezeichnete Zustände nach chirurgischen Eingriffen"
-            },
-            {
               "code": "Z96.64",
               "name": "Vorhandensein einer Hüftgelenkprothese"
+            },
+            {
+              "code": "Z98.88",
+              "name": "Sonstige näher bezeichnete Zustände nach chirurgischen Eingriffen"
             }
           ],
           "atc_codes": [
@@ -521,12 +521,12 @@
               "name": "Systemischer Lupus erythematodes, nicht näher bezeichnet"
             },
             {
-              "code": "M32.8",
-              "name": "Sonstige Formen des systemischen Lupus erythematodes"
-            },
-            {
               "code": "M32.1",
               "name": "Systemischer Lupus erythematodes mit Beteiligung von Organen oder Organsystemen"
+            },
+            {
+              "code": "M32.8",
+              "name": "Sonstige Formen des systemischen Lupus erythematodes"
             }
           ],
           "atc_codes": [
@@ -3805,6 +3805,8 @@
             "20520339",
             "20631731",
             "20647241",
+            "20698764",
+            "20698770",
             "20780402",
             "20865475",
             "20865506",
@@ -7440,7 +7442,8 @@
             "18112484",
             "18112490",
             "19500797",
-            "19500811"
+            "19500811",
+            "20647838"
           ],
           "zvt_best": "Humaninsulin + Metformin\n(Hinweis: ggf. Therapie nur mit Humaninsulin, wenn Metformin nicht ausreichend wirksam ist)",
           "zn_ausmass": "Kein Zusatznutzen belegt",
@@ -7820,7 +7823,8 @@
             "18112484",
             "18112490",
             "19500797",
-            "19500811"
+            "19500811",
+            "20647838"
           ],
           "zvt_best": "Humaninsulin + Metformin\n(Hinweis: ggf. Therapie nur mit Humaninsulin, wenn Metformin gemäß Fachinformation unverträglich oder nicht ausreichend wirksam ist).",
           "zn_ausmass": "Kein Zusatznutzen belegt",
@@ -8200,7 +8204,8 @@
             "18112484",
             "18112490",
             "19500797",
-            "19500811"
+            "19500811",
+            "20647838"
           ],
           "zvt_best": "Sulfonylharnstoff (Glibenclamid oder Glimepirid)",
           "zn_ausmass": "Kein Zusatznutzen belegt",
@@ -8580,7 +8585,8 @@
             "18112484",
             "18112490",
             "19500797",
-            "19500811"
+            "19500811",
+            "20647838"
           ],
           "zvt_best": "Sulfonylharnstoff (Glibenclamid oder Glimepirid) + Metformin",
           "zn_ausmass": "Kein Zusatznutzen belegt",
@@ -9358,7 +9364,6 @@
             "11257587",
             "11257593",
             "11257601",
-            "15233715",
             "18335801",
             "18335818",
             "18335824",
@@ -10195,6 +10200,8 @@
             "20520339",
             "20631731",
             "20647241",
+            "20698764",
+            "20698770",
             "20780402",
             "20865475",
             "20865506",
@@ -10356,16 +10363,16 @@
           "awg_beschluss": "Ultibro Breezhaler/Xoterna Breezhaler ist für die bronchialerweiternde Erhaltungstherapie zur Symptomlinderung bei erwachsenen Patienten mit chronisch-obstruktiver Lungenerkrankung (COPD) angezeigt.",
           "icd_codes": [
             {
-              "code": "J44.90",
-              "name": "Chronische obstruktive Lungenkrankheit, nicht näher bezeichnet: FEV1 <35 % des Sollwertes"
-            },
-            {
               "code": "J44.99",
               "name": "Chronische obstruktive Lungenkrankheit, nicht näher bezeichnet: FEV1 nicht näher bezeichnet"
             },
             {
+              "code": "J44.90",
+              "name": "Chronische obstruktive Lungenkrankheit, nicht näher bezeichnet: FEV1 <35 % des Sollwertes"
+            },
+            {
               "code": "J44.91",
-              "name": "Chronische obstruktive Lungenkrankheit, nicht näher bezeichnet: FEV1 >=35 % und <50 % des Sollwertes"
+              "name": "Chronische obstruktive Lungenkrankheit, nicht näher bezeichnet: FEV1 >=35 % und <50 % des Sollwertes"
             }
           ],
           "atc_codes": null,
@@ -15388,73 +15395,6 @@
       ]
     },
     {
-      "id_be": "297",
-      "id_be_akz": "2017-06-15-D-289",
-      "url": "https://www.g-ba.de/bewertungsverfahren/nutzenbewertung/296/",
-      "handelsname": "Blincyto",
-      "pharmazeutischer_unternehmer": "Amgen GmbH",
-      "therapeutisches_gebiet_text": "akute lymphatische Leukämie (onkologische Erkrankungen)",
-      "therapiegebiet": "onkologische Erkrankungen",
-      "therapiegebiet_atc": "Hämatologie",
-      "orphan_drug": true,
-      "atmp": false,
-      "reg_status": "Beschluss_orph",
-      "bewertungstyp": "Neubewertung nach Fristablauf",
-      "patientengruppen": [
-        {
-          "pat_gr_id": "620",
-          "wirkstoff_inn": "Blinatumomab",
-          "wirkstoff_kombination": null,
-          "datum_beschluss": "2017-12-07",
-          "datum_befristung_bis": null,
-          "bewertungstyp": "Neubewertung nach Fristablauf",
-          "bewertung_anlass_satz": "Bei der vorliegenden Bewertung handelt es sich um die erneute Nutzenbewertung des Wirkstoffs Blinatumomab mit dem Anwendungsgebiet: „Blincyto wird angewendet zur Behandlung von Erwachsenen mit Philadelphia-Chromosom negativer, rezidivierter oder refraktärer B-Vorläufer akuter lymphatischer Leukämie (ALL).“, aufgrund des Ablaufes der Befristung der Geltungsdauer des vorangegangenen Beschlusses.",
-          "patientengruppe": "Erwachsene mit Philadelphia-Chromosom negativer, rezidivierter oder refraktärer B-Vorläufer akuter lymphatischer Leukämie (ALL)",
-          "awg_kurz": "Die Verschlagwortung zum Anwendungsgebiet des Beschlusses wird zu einem späteren Zeitpunkt ausgewiesen.",
-          "awg_beschluss": "Blincyto wird angewendet zur Behandlung von Erwachsenen mit Philadelphia-Chromosom negativer, rezidivierter oder refraktärer B-Vorläufer akuter lymphatischer Leukämie (ALL).",
-          "icd_codes": [
-            {
-              "code": "C91.00",
-              "name": "Akute lymphatische Leukämie [ALL]: Ohne Angabe einer kompletten Remission"
-            },
-            {
-              "code": "C91.01",
-              "name": "Akute lymphatische Leukämie [ALL]: In kompletter Remission"
-            }
-          ],
-          "atc_codes": [
-            "L01FX07"
-          ],
-          "pzn": [
-            "11182837"
-          ],
-          "zvt_best": null,
-          "zn_ausmass": "Beträchtlich",
-          "zn_wahrscheinlichkeit": null,
-          "zn_text": "Ausmaß des Zusatznutzens: beträchtlich",
-          "endpunkte": {
-            "mortalitaet": {
-              "effekt": "↑↑",
-              "beschreibung": "Vorteil im Gesamtüberleben."
-            },
-            "morbiditaet": {
-              "effekt": "n.b.",
-              "beschreibung": "Die Daten sind nicht bewertbar."
-            },
-            "lebensqualitaet": {
-              "effekt": "n.b.",
-              "beschreibung": "Die Daten sind nicht bewertbar."
-            },
-            "ue": {
-              "effekt": "n.b.",
-              "beschreibung": "Die Daten sind nicht bewertbar."
-            }
-          },
-          "quelle_url": "https://www.g-ba.de/bewertungsverfahren/nutzenbewertung/296/"
-        }
-      ]
-    },
-    {
       "id_be": "136",
       "id_be_akz": "2014-09-01-D-134",
       "url": "https://www.g-ba.de/bewertungsverfahren/nutzenbewertung/136/",
@@ -15481,28 +15421,28 @@
           "awg_beschluss": "Regorafenib (Stivarga) ist angezeigt zur Behandlung von erwachsenen Patienten mit nicht resezierbaren oder metastasierten gastrointestinalen Stromatumoren (GIST), die unter einer früheren Behandlung mit Imatinib und Sunitinib progredient waren oder diese nicht vertragen haben.",
           "icd_codes": [
             {
-              "code": "C15.9",
-              "name": "Bösartige Neubildung: Ösophagus, nicht näher bezeichnet"
-            },
-            {
-              "code": "C17.9",
-              "name": "Bösartige Neubildung: Dünndarm, nicht näher bezeichnet"
-            },
-            {
-              "code": "C16.9",
-              "name": "Bösartige Neubildung: Magen, nicht näher bezeichnet"
+              "code": "C26.9",
+              "name": "Bösartige Neubildung: Ungenau bezeichnete Lokalisationen des Verdauungssystems"
             },
             {
               "code": "C48.2",
               "name": "Bösartige Neubildung: Peritoneum, nicht näher bezeichnet"
             },
             {
-              "code": "C26.9",
-              "name": "Bösartige Neubildung: Ungenau bezeichnete Lokalisationen des Verdauungssystems"
+              "code": "C15.9",
+              "name": "Bösartige Neubildung: Ösophagus, nicht näher bezeichnet"
+            },
+            {
+              "code": "C16.9",
+              "name": "Bösartige Neubildung: Magen, nicht näher bezeichnet"
             },
             {
               "code": "C18.9",
               "name": "Bösartige Neubildung: Kolon, nicht näher bezeichnet"
+            },
+            {
+              "code": "C17.9",
+              "name": "Bösartige Neubildung: Dünndarm, nicht näher bezeichnet"
             }
           ],
           "atc_codes": [
@@ -15670,6 +15610,8 @@
             "20520339",
             "20631731",
             "20647241",
+            "20698764",
+            "20698770",
             "20780402",
             "20865475",
             "20865506",
@@ -17270,7 +17212,8 @@
             "18112484",
             "18112490",
             "19500797",
-            "19500811"
+            "19500811",
+            "20647838"
           ],
           "zvt_best": "Humaninsulin in Kombination mit einem Sulfonylharnstoff (Glibenclamid oder Glimepirid)\n(Hinweis: ggf. nur Therapie mit Humaninsulin)",
           "zn_ausmass": "Kein Zusatznutzen belegt",
@@ -17545,6 +17488,9 @@
             "19720010",
             "19743956",
             "19743962",
+            "19770143",
+            "19770166",
+            "19770172",
             "19863264",
             "19863270",
             "19878969",
@@ -19903,10 +19849,6 @@
               "name": "Bösartiges Melanom der oberen Extremität, einschließlich Schulter"
             },
             {
-              "code": "C43.8",
-              "name": "Bösartiges Melanom der Haut, mehrere Teilbereiche überlappend"
-            },
-            {
               "code": "C43.2",
               "name": "Bösartiges Melanom des Ohres und des äußeren Gehörganges"
             },
@@ -19919,16 +19861,20 @@
               "name": "Bösartiges Melanom der unteren Extremität, einschließlich Hüfte"
             },
             {
-              "code": "C43.5",
-              "name": "Bösartiges Melanom des Rumpfes"
-            },
-            {
               "code": "C43.1",
               "name": "Bösartiges Melanom des Augenlides, einschließlich Kanthus"
             },
             {
               "code": "C43.9",
               "name": "Bösartiges Melanom der Haut, nicht näher bezeichnet"
+            },
+            {
+              "code": "C43.59",
+              "name": "Bösartiges Melanom sonstiger und nicht näher bezeichneter Teile des Rumpfes"
+            },
+            {
+              "code": "C43.8",
+              "name": "Bösartiges Melanom der Haut, mehrere Teilbereiche überlappend"
             }
           ],
           "atc_codes": [
@@ -19991,16 +19937,8 @@
               "name": "Bösartiges Melanom der unteren Extremität, einschließlich Hüfte"
             },
             {
-              "code": "C43.5",
-              "name": "Bösartiges Melanom des Rumpfes"
-            },
-            {
               "code": "C43.2",
               "name": "Bösartiges Melanom des Ohres und des äußeren Gehörganges"
-            },
-            {
-              "code": "C43.8",
-              "name": "Bösartiges Melanom der Haut, mehrere Teilbereiche überlappend"
             },
             {
               "code": "C43.9",
@@ -20013,6 +19951,14 @@
             {
               "code": "C43.4",
               "name": "Bösartiges Melanom der behaarten Kopfhaut und des Halses"
+            },
+            {
+              "code": "C43.8",
+              "name": "Bösartiges Melanom der Haut, mehrere Teilbereiche überlappend"
+            },
+            {
+              "code": "C43.59",
+              "name": "Bösartiges Melanom sonstiger und nicht näher bezeichneter Teile des Rumpfes"
             }
           ],
           "atc_codes": [
@@ -23236,7 +23182,6 @@
             "04868876",
             "04870548",
             "10946899",
-            "14447147",
             "17895099",
             "17895107",
             "17895113",
@@ -23283,7 +23228,6 @@
             "18830794",
             "18878430",
             "19056049",
-            "19116107",
             "19181139",
             "19183322",
             "19454465",
@@ -30921,6 +30865,8 @@
             "20520339",
             "20631731",
             "20647241",
+            "20698764",
+            "20698770",
             "20780402",
             "20865475",
             "20865506",
@@ -32610,7 +32556,8 @@
             "19454258",
             "20547597",
             "20604390",
-            "20604409"
+            "20604409",
+            "20964125"
           ],
           "zvt_best": "−\tGefitinib oder Erlotinib\noder\n−\tCisplatin in Kombination mit einem Drittgenerationszytostatikum (Vinorelbin oder Gemcitabin oder Docetaxel oder Paclitaxel oder Pemetrexed) unter Beachtung des Zulassungsstatus\noder\n−\tCarboplatin in Kombination mit einem Drittgenerationszytostatikum (nur für Patienten mit erhöhtem Risiko für Cisplatin-induzierte Nebenwirkungen im Rahmen einer Kombinationstherapie; vgl. Anlage VI zum Abschnitt K der Arzneimittel-Richtlinie)",
           "zn_ausmass": "Erheblich",
@@ -32705,7 +32652,8 @@
             "19454258",
             "20547597",
             "20604390",
-            "20604409"
+            "20604409",
+            "20964125"
           ],
           "zvt_best": "−\tGefitinib oder Erlotinib\noder\n−\tCisplatin in Kombination mit einem Drittgenerationszytostatikum (Vinorelbin oder Gemcitabin oder Docetaxel oder Paclitaxel oder Pemetrexed) unter Beachtung des Zulassungsstatus\noder\n−\tCarboplatin in Kombination mit einem Drittgenerationszytostatikum (nur für Patienten mit erhöhtem Risiko für Cisplatin-induzierte Nebenwirkungen im Rahmen einer Kombinationstherapie; vgl. Anlage VI zum Abschnitt K der Arzneimittel-Richtlinie)",
           "zn_ausmass": "Kein Zusatznutzen belegt",
@@ -32800,7 +32748,8 @@
             "19454258",
             "20547597",
             "20604390",
-            "20604409"
+            "20604409",
+            "20964125"
           ],
           "zvt_best": "−\tGefitinib oder Erlotinib\noder\n−\tCisplatin in Kombination mit einem Drittgenerationszytostatikum (Vinorelbin oder Gemcitabin oder Docetaxel oder Paclitaxel oder Pemetrexed) unter Beachtung des Zulassungsstatus\noder\n−\tCarboplatin in Kombination mit einem Drittgenerationszytostatikum (nur für Patienten mit erhöhtem Risiko für Cisplatin-induzierte Nebenwirkungen im Rahmen einer Kombinationstherapie; vgl. Anlage VI zum Abschnitt K der Arzneimittel-Richtlinie)",
           "zn_ausmass": "Kein Zusatznutzen belegt",
@@ -32895,7 +32844,8 @@
             "19454258",
             "20547597",
             "20604390",
-            "20604409"
+            "20604409",
+            "20964125"
           ],
           "zvt_best": "−\tGefitinib oder Erlotinib\noder\n−\tMonotherapie mit Gemcitabin oder Vinorelbin",
           "zn_ausmass": "Kein Zusatznutzen belegt",
@@ -32990,7 +32940,8 @@
             "19454258",
             "20547597",
             "20604390",
-            "20604409"
+            "20604409",
+            "20964125"
           ],
           "zvt_best": "−\tGefitinib oder Erlotinib\noder\n−\tDocetaxel oder Pemetrexed",
           "zn_ausmass": "Kein Zusatznutzen belegt",
@@ -34261,8 +34212,6 @@
             "12448220",
             "12500357",
             "12500363",
-            "12901576",
-            "12901582",
             "13624593",
             "13650372",
             "13832699",
@@ -34366,8 +34315,6 @@
             "12448220",
             "12500357",
             "12500363",
-            "12901576",
-            "12901582",
             "13624593",
             "13650372",
             "13832699",
@@ -37084,6 +37031,8 @@
             "20520339",
             "20631731",
             "20647241",
+            "20698764",
+            "20698770",
             "20780402",
             "20865475",
             "20865506",
@@ -39907,7 +39856,9 @@
             "19497635",
             "19779210",
             "19825849",
-            "20057456"
+            "20057456",
+            "20823086",
+            "20823117"
           ],
           "zvt_best": "Sulfonylharnstoff (Glibenclamid oder Glimepirid)",
           "zn_ausmass": "Kein Zusatznutzen belegt",
@@ -40312,7 +40263,9 @@
             "19497635",
             "19779210",
             "19825849",
-            "20057456"
+            "20057456",
+            "20823086",
+            "20823117"
           ],
           "zvt_best": "Sulfonylharnstoff (Glibenclamid oder Glimepirid)",
           "zn_ausmass": "Kein Zusatznutzen belegt",
@@ -40717,7 +40670,9 @@
             "19497635",
             "19779210",
             "19825849",
-            "20057456"
+            "20057456",
+            "20823086",
+            "20823117"
           ],
           "zvt_best": "Metformin + Sulfonylharnstoff (Glibenclamid oder Glimepirid)",
           "zn_ausmass": "Gering",
@@ -41122,7 +41077,9 @@
             "19497635",
             "19779210",
             "19825849",
-            "20057456"
+            "20057456",
+            "20823086",
+            "20823117"
           ],
           "zvt_best": "Metformin + Sulfonylharnstoff (Glibenclamid oder Glimepirid)",
           "zn_ausmass": "Beträchtlich",
@@ -41527,7 +41484,9 @@
             "19497635",
             "19779210",
             "19825849",
-            "20057456"
+            "20057456",
+            "20823086",
+            "20823117"
           ],
           "zvt_best": "Metformin + Sulfonylharnstoff (Glibenclamid oder Glimepirid)\n(Hinweis: Wenn Metformin gemäß Fachinformation nicht geeignet ist, ist Humaninsulin als Therapieoption einzusetzen.)",
           "zn_ausmass": "Kein Zusatznutzen belegt",
@@ -41932,7 +41891,9 @@
             "19497635",
             "19779210",
             "19825849",
-            "20057456"
+            "20057456",
+            "20823086",
+            "20823117"
           ],
           "zvt_best": "Metformin + Sulfonylharnstoff (Glibenclamid oder Glimepirid) (Hinweis: Wenn Metformin gemäß Fachinformation nicht geeignet ist, ist Humaninsulin als Therapieoption einzusetzen.)",
           "zn_ausmass": "Beträchtlich",
@@ -42337,7 +42298,9 @@
             "19497635",
             "19779210",
             "19825849",
-            "20057456"
+            "20057456",
+            "20823086",
+            "20823117"
           ],
           "zvt_best": "Metformin + Humaninsulin\n(Hinweis: Therapie nur mit Humaninsulin, wenn Metformin gemäß Fachinformation nicht ausreichend wirksam oder unverträglich ist.)",
           "zn_ausmass": "Kein Zusatznutzen belegt",
@@ -42742,7 +42705,9 @@
             "19497635",
             "19779210",
             "19825849",
-            "20057456"
+            "20057456",
+            "20823086",
+            "20823117"
           ],
           "zvt_best": "Metformin + Humaninsulin\n(Hinweis: Therapie nur mit Humaninsulin, wenn Metformin gemäß Fachinformation nicht ausreichend wirksam oder unverträglich ist.)",
           "zn_ausmass": "Beträchtlich",
@@ -43147,7 +43112,9 @@
             "19497635",
             "19779210",
             "19825849",
-            "20057456"
+            "20057456",
+            "20823086",
+            "20823117"
           ],
           "zvt_best": "Metformin + Humaninsulin\n(Hinweis: Therapie nur mit Humaninsulin, wenn Metformin gemäß Fachinformation nicht ausreichend wirksam oder unverträglich ist.)",
           "zn_ausmass": "Kein Zusatznutzen belegt",
@@ -43552,7 +43519,9 @@
             "19497635",
             "19779210",
             "19825849",
-            "20057456"
+            "20057456",
+            "20823086",
+            "20823117"
           ],
           "zvt_best": "Metformin + Humaninsulin\n(Hinweis: Therapie nur mit Humaninsulin, wenn Metformin gemäß Fachinformation nicht ausreichend wirksam oder unverträglich ist.)",
           "zn_ausmass": "Beträchtlich",
@@ -46839,7 +46808,8 @@
             "19454258",
             "20547597",
             "20604390",
-            "20604409"
+            "20604409",
+            "20964125"
           ],
           "zvt_best": "Docetaxel",
           "zn_ausmass": "Kein Zusatznutzen belegt",
@@ -46934,7 +46904,8 @@
             "19454258",
             "20547597",
             "20604390",
-            "20604409"
+            "20604409",
+            "20964125"
           ],
           "zvt_best": "Best Supportive Care",
           "zn_ausmass": "Kein Zusatznutzen belegt",
@@ -56586,12 +56557,12 @@
           "awg_beschluss": "Opsumit, als Monotherapie oder in Kombination, ist indiziert für die Langzeitbehandlung der pulmonal arteriellen Hypertonie (PAH) bei erwachsenen Patienten mit WHO Funktionsklasse (WHO-FC) II bis III. Die Wirksamkeit wurde bei Patienten mit PAH nachgewiesen, einschließlich idiopathischer und erblicher PAH, PAH in Assoziation mit Bindegewebserkrankungen sowie PAH in Assoziation mit korrigierten einfachen angeborenen Herzfehlern.",
           "icd_codes": [
             {
-              "code": "I27.28",
-              "name": "Sonstige näher bezeichnete sekundäre pulmonale Hypertonie"
+              "code": "I27.00",
+              "name": "Idiopathische und hereditäre pulmonale arterielle Hypertonie [IPAH und HPAH]"
             },
             {
-              "code": "I27.0",
-              "name": "Primäre pulmonale Hypertonie"
+              "code": "I27.08",
+              "name": "Sonstige primäre pulmonale Hypertonie"
             }
           ],
           "atc_codes": [
@@ -63642,7 +63613,8 @@
             "20214068",
             "20214080",
             "20214097",
-            "20214105"
+            "20214105",
+            "21019127"
           ],
           "zvt_best": "Amisulprid oder Aripiprazol oder Olanzapin oder Paliperidon oder Quetiapin oder Risperidon oder Ziprasidon.",
           "zn_ausmass": "Kein Zusatznutzen belegt",
@@ -63817,7 +63789,8 @@
             "20214068",
             "20214080",
             "20214097",
-            "20214105"
+            "20214105",
+            "21019127"
           ],
           "zvt_best": "Amisulprid oder Aripiprazol oder Olanzapin oder Paliperidon oder Quetiapin oder Risperidon oder Ziprasidon.",
           "zn_ausmass": "Gering",
@@ -63992,7 +63965,8 @@
             "20214068",
             "20214080",
             "20214097",
-            "20214105"
+            "20214105",
+            "21019127"
           ],
           "zvt_best": "Amisulprid oder Aripiprazol oder Olanzapin oder Paliperidon oder Quetiapin oder Risperidon oder Ziprasidon.",
           "zn_ausmass": "Kein Zusatznutzen belegt",
@@ -71018,73 +70992,6 @@
       ]
     },
     {
-      "id_be": "435",
-      "id_be_akz": "2019-02-15-D-397",
-      "url": "https://www.g-ba.de/bewertungsverfahren/nutzenbewertung/468/",
-      "handelsname": "Blincyto",
-      "pharmazeutischer_unternehmer": "Amgen GmbH",
-      "therapeutisches_gebiet_text": "akute lymphatische Leukämie (onkologische Erkrankungen)",
-      "therapiegebiet": "onkologische Erkrankungen",
-      "therapiegebiet_atc": "Onkologie",
-      "orphan_drug": true,
-      "atmp": false,
-      "reg_status": "Beschluss_orph",
-      "bewertungstyp": "Neues Anwendungsgebiet",
-      "patientengruppen": [
-        {
-          "pat_gr_id": "749",
-          "wirkstoff_inn": "Blinatumomab",
-          "wirkstoff_kombination": null,
-          "datum_beschluss": "2019-08-15",
-          "datum_befristung_bis": null,
-          "bewertungstyp": "Neues Anwendungsgebiet",
-          "bewertung_anlass_satz": "Bei der vorliegenden Bewertung handelt es sich um die Nutzenbewertung des Wirkstoffs Blinatumomab in einem neuen Anwendungsgebiet: „Blincyto wird als Monotherapie angewendet zur Behandlung von pädiatrischen Patienten im Alter von 1 Jahr oder älter mit Philadelphia-Chromosom-negativer, CD19-positiver B-Vorläufer-ALL, die refraktär ist oder nach mindestens zwei vorangegangenen Therapien rezidiviert ist oder nach vorangegangener allogener hämatopoetischer Stammzelltransplantation rezidiviert ist“.",
-          "patientengruppe": "Pädiatrische Patienten im Alter von 1 Jahr oder älter mit Philadelphia-Chromosom-negativer, CD19-positiver B-Vorläufer-ALL, die refraktär ist oder nach mindestens zwei vorangegangenen Therapien rezidiviert ist oder nach vorangegangener allogener hämatopoetischer Stammzelltransplantation rezidiviert ist",
-          "awg_kurz": "Die Verschlagwortung zum Anwendungsgebiet des Beschlusses wird zu einem späteren Zeitpunkt ausgewiesen.",
-          "awg_beschluss": "Blincyto wird als Monotherapie angewendet zur Behandlung von pädiatrischen Patienten im Alter von 1 Jahr oder älter mit Philadelphia-Chromosom-negativer, CD19-positiver B-Vorläufer-ALL, die refraktär ist oder nach mindestens zwei vorangegangenen Therapien rezidiviert ist oder nach vorangegangener allogener hämatopoetischer Stammzelltransplantation rezidiviert ist.",
-          "icd_codes": [
-            {
-              "code": "C91.01",
-              "name": "Akute lymphatische Leukämie [ALL]: In kompletter Remission"
-            },
-            {
-              "code": "C91.00",
-              "name": "Akute lymphatische Leukämie [ALL]: Ohne Angabe einer kompletten Remission"
-            }
-          ],
-          "atc_codes": [
-            "L01FX07"
-          ],
-          "pzn": [
-            "11182837"
-          ],
-          "zvt_best": null,
-          "zn_ausmass": "Nicht quantifizierbar",
-          "zn_wahrscheinlichkeit": null,
-          "zn_text": "Ausmaß des Zusatznutzens: Nicht quantifizierbar",
-          "endpunkte": {
-            "mortalitaet": {
-              "effekt": "n.b.",
-              "beschreibung": "Die Daten sind nicht bewertbar."
-            },
-            "morbiditaet": {
-              "effekt": "n.b.",
-              "beschreibung": "Die Daten sind nicht bewertbar."
-            },
-            "lebensqualitaet": {
-              "effekt": "Ø",
-              "beschreibung": "Es liegen keine Daten vor."
-            },
-            "ue": {
-              "effekt": "n.b.",
-              "beschreibung": "Die Daten sind nicht bewertbar."
-            }
-          },
-          "quelle_url": "https://www.g-ba.de/bewertungsverfahren/nutzenbewertung/468/"
-        }
-      ]
-    },
-    {
       "id_be": "421",
       "id_be_akz": "2019-01-01-D-412",
       "url": "https://www.g-ba.de/bewertungsverfahren/nutzenbewertung/425/",
@@ -73463,73 +73370,6 @@
       ]
     },
     {
-      "id_be": "437",
-      "id_be_akz": "2019-02-15-D-429",
-      "url": "https://www.g-ba.de/bewertungsverfahren/nutzenbewertung/443/",
-      "handelsname": "Blincyto",
-      "pharmazeutischer_unternehmer": "Amgen GmbH",
-      "therapeutisches_gebiet_text": "akute lymphatische Leukämie (onkologische Erkrankungen)",
-      "therapiegebiet": "onkologische Erkrankungen",
-      "therapiegebiet_atc": "Onkologie",
-      "orphan_drug": true,
-      "atmp": false,
-      "reg_status": "Beschluss_orph",
-      "bewertungstyp": "Neues Anwendungsgebiet",
-      "patientengruppen": [
-        {
-          "pat_gr_id": "869",
-          "wirkstoff_inn": "Blinatumomab",
-          "wirkstoff_kombination": null,
-          "datum_beschluss": "2019-08-15",
-          "datum_befristung_bis": null,
-          "bewertungstyp": "Neues Anwendungsgebiet",
-          "bewertung_anlass_satz": "Bei der vorliegenden Bewertung handelt es sich um die Nutzenbewertung des Wirkstoffs Blinatumomab in einem neuen Anwendungsgebiet: „Blincyto wird als Monotherapie angewendet zur Behandlung von Erwachsenen mit Philadelphia-Chromosom-negativer, CD19-positiver B-Vorläufer-ALL in erster oder zweiter kompletter Remission mit einer minimalen Resterkrankung (MRD) von mindestens 0,1 %“.",
-          "patientengruppe": "Erwachsene Patienten mit Philadelphia-Chromosom-negativer, CD19-positiver B-Vorläufer-ALL in erster oder zweiter kompletter Remission mit einer minimalen Resterkrankung (MRD) von mindestens 0,1 %",
-          "awg_kurz": "Die Verschlagwortung zum Anwendungsgebiet des Beschlusses wird zu einem späteren Zeitpunkt ausgewiesen.",
-          "awg_beschluss": "Blincyto wird als Monotherapie angewendet zur Behandlung von Erwachsenen mit Philadelphia-Chromosom-negativer, CD19-positiver B-Vorläufer-ALL in erster oder zweiter kompletter Remission mit einer minimalen Resterkrankung (MRD) von mindestens 0,1 %.",
-          "icd_codes": [
-            {
-              "code": "C91.00",
-              "name": "Akute lymphatische Leukämie [ALL]: Ohne Angabe einer kompletten Remission"
-            },
-            {
-              "code": "C91.01",
-              "name": "Akute lymphatische Leukämie [ALL]: In kompletter Remission"
-            }
-          ],
-          "atc_codes": [
-            "L01FX07"
-          ],
-          "pzn": [
-            "11182837"
-          ],
-          "zvt_best": null,
-          "zn_ausmass": "Nicht quantifizierbar",
-          "zn_wahrscheinlichkeit": null,
-          "zn_text": "Ausmaß des Zusatznutzens: Nicht quantifizierbar",
-          "endpunkte": {
-            "mortalitaet": {
-              "effekt": "n.b.",
-              "beschreibung": "Die Daten sind nicht bewertbar."
-            },
-            "morbiditaet": {
-              "effekt": "n.b.",
-              "beschreibung": "Die Daten sind nicht bewertbar."
-            },
-            "lebensqualitaet": {
-              "effekt": "n.b.",
-              "beschreibung": "Die Daten sind nicht bewertbar."
-            },
-            "ue": {
-              "effekt": "n.b.",
-              "beschreibung": "Die Daten sind nicht bewertbar."
-            }
-          },
-          "quelle_url": "https://www.g-ba.de/bewertungsverfahren/nutzenbewertung/443/"
-        }
-      ]
-    },
-    {
       "id_be": "463",
       "id_be_akz": "2019-09-01-D-431",
       "url": "https://www.g-ba.de/bewertungsverfahren/nutzenbewertung/431/",
@@ -73764,16 +73604,16 @@
               "name": "Angina pectoris, nicht näher bezeichnet"
             },
             {
-              "code": "I21.4",
-              "name": "Akuter subendokardialer Myokardinfarkt"
-            },
-            {
               "code": "I20.8",
               "name": "Sonstige Formen der Angina pectoris"
             },
             {
               "code": "I22.0",
               "name": "Rezidivierender Myokardinfarkt der Vorderwand"
+            },
+            {
+              "code": "I21.48",
+              "name": "Sonstiger und nicht näher bezeichneter akuter subendokardialer Myokardinfarkt"
             }
           ],
           "atc_codes": [
@@ -83940,12 +83780,12 @@
               "name": "Systemischer Lupus erythematodes mit Beteiligung von Organen oder Organsystemen"
             },
             {
-              "code": "M32.8",
-              "name": "Sonstige Formen des systemischen Lupus erythematodes"
-            },
-            {
               "code": "M32.9",
               "name": "Systemischer Lupus erythematodes, nicht näher bezeichnet"
+            },
+            {
+              "code": "M32.8",
+              "name": "Sonstige Formen des systemischen Lupus erythematodes"
             }
           ],
           "atc_codes": [
@@ -84865,6 +84705,7 @@
             "20214134",
             "20214140",
             "20222524",
+            "20272605",
             "20361935",
             "20419221",
             "20419238",
@@ -85399,6 +85240,7 @@
             "20214134",
             "20214140",
             "20222524",
+            "20272605",
             "20361935",
             "20419221",
             "20419238",
@@ -85933,6 +85775,7 @@
             "20214134",
             "20214140",
             "20222524",
+            "20272605",
             "20361935",
             "20419221",
             "20419238",
@@ -86467,6 +86310,7 @@
             "20214134",
             "20214140",
             "20222524",
+            "20272605",
             "20361935",
             "20419221",
             "20419238",
@@ -87001,6 +86845,7 @@
             "20214134",
             "20214140",
             "20222524",
+            "20272605",
             "20361935",
             "20419221",
             "20419238",
@@ -87535,6 +87380,7 @@
             "20214134",
             "20214140",
             "20222524",
+            "20272605",
             "20361935",
             "20419221",
             "20419238",
@@ -88069,6 +87915,7 @@
             "20214134",
             "20214140",
             "20222524",
+            "20272605",
             "20361935",
             "20419221",
             "20419238",
@@ -90778,8 +90625,13 @@
             "19368501",
             "19408979",
             "19441356",
+            "19709853",
             "20168948",
+            "20864961",
+            "20864978",
             "20915196",
+            "20936287",
+            "20936293",
             "21037645",
             "21037651",
             "21037668",
@@ -90919,8 +90771,13 @@
             "19368501",
             "19408979",
             "19441356",
+            "19709853",
             "20168948",
+            "20864961",
+            "20864978",
             "20915196",
+            "20936287",
+            "20936293",
             "21037645",
             "21037651",
             "21037668",
@@ -91044,8 +90901,13 @@
             "19368501",
             "19408979",
             "19441356",
+            "19709853",
             "20168948",
+            "20864961",
+            "20864978",
             "20915196",
+            "20936287",
+            "20936293",
             "21037645",
             "21037651",
             "21037668",
@@ -94350,6 +94212,7 @@
             "20201947",
             "20288865",
             "20308823",
+            "20602824",
             "20602830"
           ],
           "zvt_best": null,
@@ -94429,6 +94292,7 @@
             "20201947",
             "20288865",
             "20308823",
+            "20602824",
             "20602830"
           ],
           "zvt_best": null,
@@ -96637,7 +96501,6 @@
             "17998103",
             "17998126",
             "18009817",
-            "18116944",
             "18295674",
             "18352426",
             "18367511",
@@ -96718,7 +96581,6 @@
             "17998103",
             "17998126",
             "18009817",
-            "18116944",
             "18295674",
             "18352426",
             "18367511",
@@ -96916,6 +96778,9 @@
             "19720010",
             "19743956",
             "19743962",
+            "19770143",
+            "19770166",
+            "19770172",
             "19863264",
             "19863270",
             "19878969",
@@ -97033,7 +96898,8 @@
             "19533710",
             "19670097",
             "19691780",
-            "20053197"
+            "20053197",
+            "20950399"
           ],
           "zvt_best": "Eine patientenindividuelle Therapie unter Berücksichtigung der ALK-Inhibitoren Alectinib und Ceritinib sowie von Kombinations- oder Mono-Chemotherapien",
           "zn_ausmass": "Kein Zusatznutzen belegt",
@@ -97107,7 +96973,8 @@
             "19533710",
             "19670097",
             "19691780",
-            "20053197"
+            "20053197",
+            "20950399"
           ],
           "zvt_best": "Best Supportive Care",
           "zn_ausmass": "Kein Zusatznutzen belegt",
@@ -98098,7 +97965,6 @@
             "N06BA12"
           ],
           "pzn": [
-            "15233715",
             "19210496",
             "19210504",
             "19210510",
@@ -98162,9 +98028,7 @@
           "atc_codes": [
             "N06BA12"
           ],
-          "pzn": [
-            "15233715"
-          ],
+          "pzn": null,
           "zvt_best": "Atomoxetin oder Methylphenidat, im Rahmen einer therapeutischen Gesamtstrategie.",
           "zn_ausmass": "Kein Zusatznutzen belegt",
           "zn_wahrscheinlichkeit": null,
@@ -99554,6 +99418,9 @@
             "18453481",
             "18453498",
             "19058723",
+            "19770143",
+            "19770166",
+            "19770172",
             "19863264",
             "19863270",
             "20546089",
@@ -99729,10 +99596,6 @@
           "awg_beschluss": "Ofev wird außerdem angewendet bei Erwachsenen zur Behandlung anderer chronischer progredient fibrosierender interstitieller Lungenerkrankungen (ILDs) [ausgenommen idiopathische Lungenfibrose (IPF) und interstitielle Lungenerkrankung mit systemischer Sklerose (SSc-ILD)].",
           "icd_codes": [
             {
-              "code": "J70.1",
-              "name": "Chronische und sonstige Lungenbeteiligung bei Strahleneinwirkung"
-            },
-            {
               "code": "J68.4",
               "name": "Chronische Krankheiten der Atmungsorgane durch chemische Substanzen, Gase, Rauch und Dämpfe"
             },
@@ -99745,12 +99608,16 @@
               "name": "Interstitielle Lungenkrankheit, nicht näher bezeichnet: Ohne Angabe einer akuten Exazerbation"
             },
             {
-              "code": "J70.3",
-              "name": "Chronische arzneimittelinduzierte interstitielle Lungenkrankheiten"
-            },
-            {
               "code": "J84.80",
               "name": "Sonstige näher bezeichnete interstitielle Lungenkrankheiten: Ohne Angabe einer akuten Exazerbation"
+            },
+            {
+              "code": "J70.1",
+              "name": "Chronische und sonstige Lungenbeteiligung bei Strahleneinwirkung"
+            },
+            {
+              "code": "J70.3",
+              "name": "Chronische arzneimittelinduzierte interstitielle Lungenkrankheiten"
             }
           ],
           "atc_codes": [
@@ -99803,6 +99670,9 @@
             "19720010",
             "19743956",
             "19743962",
+            "19770143",
+            "19770166",
+            "19770172",
             "19863264",
             "19863270",
             "19878969",
@@ -111472,8 +111342,10 @@
             "20366134",
             "20366140",
             "20623677",
+            "20850255",
             "20892124",
-            "20896524"
+            "20896524",
+            "21010770"
           ],
           "zvt_best": "Metoprolol oder Propranolol oder Flunarizin oder Topiramat oder Amitriptylin unter Berücksichtigung der Zulassung und der Vortherapie",
           "zn_ausmass": "Kein Zusatznutzen belegt",
@@ -111546,8 +111418,10 @@
             "20366134",
             "20366140",
             "20623677",
+            "20850255",
             "20892124",
-            "20896524"
+            "20896524",
+            "21010770"
           ],
           "zvt_best": "Valproinsäure[1] oder Clostridium botulinum Toxin Typ A[2]\n\n[1 ] Entsprechend Anlage VI zum Abschnitt K der Arzneimittel-Richtlinie: wenn eine Behandlung mit allen anderen dafür zugelassenen Arzneimitteln nicht erfolgreich war oder kontraindiziert ist.\n[2] Entsprechend der Zulassung nur für die chronische Migräne.",
           "zn_ausmass": "Kein Zusatznutzen belegt",
@@ -111620,8 +111494,10 @@
             "20366134",
             "20366140",
             "20623677",
+            "20850255",
             "20892124",
-            "20896524"
+            "20896524",
+            "21010770"
           ],
           "zvt_best": "Best Supportive Care",
           "zn_ausmass": "Beträchtlich",
@@ -111782,73 +111658,6 @@
             }
           },
           "quelle_url": "https://www.g-ba.de/bewertungsverfahren/nutzenbewertung/449/"
-        }
-      ]
-    },
-    {
-      "id_be": "635",
-      "id_be_akz": "2021-02-01-D-610",
-      "url": "https://www.g-ba.de/bewertungsverfahren/nutzenbewertung/642/",
-      "handelsname": "Blincyto",
-      "pharmazeutischer_unternehmer": "Amgen GmbH",
-      "therapeutisches_gebiet_text": "akute lymphatische Leukämie (onkologische Erkrankungen)",
-      "therapiegebiet": "onkologische Erkrankungen",
-      "therapiegebiet_atc": "Hämatologie",
-      "orphan_drug": true,
-      "atmp": false,
-      "reg_status": "Beschluss_orph",
-      "bewertungstyp": "Neues Anwendungsgebiet",
-      "patientengruppen": [
-        {
-          "pat_gr_id": "1047",
-          "wirkstoff_inn": "Blinatumomab",
-          "wirkstoff_kombination": null,
-          "datum_beschluss": "2021-07-15",
-          "datum_befristung_bis": null,
-          "bewertungstyp": "Neues Anwendungsgebiet",
-          "bewertung_anlass_satz": "Bei der vorliegenden Bewertung handelt es sich um die Nutzenbewertung eines neuen Anwendungsgebietes (AWG) für den Wirkstoff Blinatumomab.",
-          "patientengruppe": "Erwachsene Patienten mit Philadelphia-Chromosom-positiver, CD19-positiver, rezidivierter oder refraktärer B-Vorläufer akuter lymphatischer Leukämie (ALL), bei denen die Behandlung mit mindestens 2 Tyrosinkinase-Inhibitoren (TKI) fehlgeschlagen ist und die keine alternativen Behandlungsoptionen haben",
-          "awg_kurz": "Die Verschlagwortung zum Anwendungsgebiet des Beschlusses wird zu einem späteren Zeitpunkt ausgewiesen.",
-          "awg_beschluss": "Blincyto wird als Monotherapie angewendet zur Behandlung von Erwachsenen mit Philadelphia-Chromosom-positiver, CD19-positiver, rezidivierter oder refraktärer B-Vorläufer akuter lymphatischer Leukämie (ALL). Bei Patienten mit Philadelphia-Chromosom-positiver B-Vorläufer ALL sollte die Behandlung mit mindestens 2 Tyrosinkinase-Inhibitoren (TKI) fehlgeschlagen sein, und sie sollten keine alternativen Behandlungsoptionen haben.",
-          "icd_codes": [
-            {
-              "code": "C91.00",
-              "name": "Akute lymphatische Leukämie [ALL]: Ohne Angabe einer kompletten Remission"
-            },
-            {
-              "code": "C91.01",
-              "name": "Akute lymphatische Leukämie [ALL]: In kompletter Remission"
-            }
-          ],
-          "atc_codes": [
-            "L01FX07"
-          ],
-          "pzn": [
-            "11182837"
-          ],
-          "zvt_best": null,
-          "zn_ausmass": "Nicht quantifizierbar",
-          "zn_wahrscheinlichkeit": "Anhaltspunkt",
-          "zn_text": "Ausmaß des Zusatznutzens und Aussagekraft der Nachweise von Blinatumomab: Anhaltspunkt für einen nicht quantifizierbaren Zusatznutzen, weil die wissenschaftliche Datengrundlage eine Quantifizierung nicht zulässt.",
-          "endpunkte": {
-            "mortalitaet": {
-              "effekt": "n.b.",
-              "beschreibung": "nicht bewertbar"
-            },
-            "morbiditaet": {
-              "effekt": "n.b.",
-              "beschreibung": "nicht bewertbar"
-            },
-            "lebensqualitaet": {
-              "effekt": "Ø",
-              "beschreibung": "Es liegen keine Daten vor."
-            },
-            "ue": {
-              "effekt": "n.b.",
-              "beschreibung": "nicht bewertbar"
-            }
-          },
-          "quelle_url": "https://www.g-ba.de/bewertungsverfahren/nutzenbewertung/642/"
         }
       ]
     },
@@ -112410,6 +112219,7 @@
             "20214134",
             "20214140",
             "20222524",
+            "20272605",
             "20361935",
             "20419221",
             "20419238",
@@ -112508,6 +112318,7 @@
             "20214134",
             "20214140",
             "20222524",
+            "20272605",
             "20361935",
             "20419221",
             "20419238",
@@ -112658,6 +112469,7 @@
             "20214134",
             "20214140",
             "20222524",
+            "20272605",
             "20361935",
             "20419221",
             "20419238",
@@ -112792,6 +112604,7 @@
             "20214134",
             "20214140",
             "20222524",
+            "20272605",
             "20361935",
             "20419221",
             "20419238",
@@ -113314,10 +113127,6 @@
               "name": "Sonstige prophylaktische Chemotherapie"
             },
             {
-              "code": "J10.1",
-              "name": "Grippe mit sonstigen Manifestationen an den Atemwegen, saisonale Influenzaviren nachgewiesen"
-            },
-            {
               "code": "J11.1",
               "name": "Grippe mit sonstigen Manifestationen an den Atemwegen, Viren nicht nachgewiesen"
             },
@@ -113328,6 +113137,10 @@
             {
               "code": "Z20.8",
               "name": "Kontakt mit und Exposition gegenüber sonstigen übertragbaren Krankheiten"
+            },
+            {
+              "code": "J10.1",
+              "name": "Grippe mit sonstigen Manifestationen an den Atemwegen, saisonale Influenzaviren nachgewiesen"
             }
           ],
           "atc_codes": [
@@ -113375,10 +113188,6 @@
               "name": "Sonstige prophylaktische Chemotherapie"
             },
             {
-              "code": "J10.1",
-              "name": "Grippe mit sonstigen Manifestationen an den Atemwegen, saisonale Influenzaviren nachgewiesen"
-            },
-            {
               "code": "J11.1",
               "name": "Grippe mit sonstigen Manifestationen an den Atemwegen, Viren nicht nachgewiesen"
             },
@@ -113389,6 +113198,10 @@
             {
               "code": "Z20.8",
               "name": "Kontakt mit und Exposition gegenüber sonstigen übertragbaren Krankheiten"
+            },
+            {
+              "code": "J10.1",
+              "name": "Grippe mit sonstigen Manifestationen an den Atemwegen, saisonale Influenzaviren nachgewiesen"
             }
           ],
           "atc_codes": [
@@ -119747,7 +119560,9 @@
             "19497635",
             "19779210",
             "19825849",
-            "20057456"
+            "20057456",
+            "20823086",
+            "20823117"
           ],
           "zvt_best": "Eine optimierte Standardtherapie zur Behandlung der symptomatischen, chronischen Herzinsuffizienz und der zugrundeliegenden Erkrankungen, wie z. B. Hypertonie, Herzrhythmusstörungen, Koronare Herzkrankheit, Diabetes mellitus, Hypercholesterinämie sowie der Begleitsymptome",
           "zn_ausmass": "Gering",
@@ -119905,10 +119720,6 @@
               "name": "Hypotonie, nicht näher bezeichnet"
             },
             {
-              "code": "T80.2",
-              "name": "Infektionen nach Infusion, Transfusion oder Injektion zu therapeutischen Zwecken"
-            },
-            {
               "code": "R57.2",
               "name": "Septischer Schock"
             },
@@ -119943,6 +119754,10 @@
             {
               "code": "R57.8",
               "name": "Sonstige Formen des Schocks"
+            },
+            {
+              "code": "T80.2",
+              "name": "Infektionen nach Infusion, Transfusion oder Injektion zu therapeutischen Zwecken"
             }
           ],
           "atc_codes": [
@@ -120405,73 +120220,6 @@
       ]
     },
     {
-      "id_be": "719",
-      "id_be_akz": "2021-08-01-D-703",
-      "url": "https://www.g-ba.de/bewertungsverfahren/nutzenbewertung/720/",
-      "handelsname": "Blincyto",
-      "pharmazeutischer_unternehmer": "Amgen GmbH",
-      "therapeutisches_gebiet_text": "akute lymphatische Leukämie (onkologische Erkrankungen)",
-      "therapiegebiet": "onkologische Erkrankungen",
-      "therapiegebiet_atc": "Onkologie",
-      "orphan_drug": true,
-      "atmp": false,
-      "reg_status": "Beschluss_orph",
-      "bewertungstyp": "Neues Anwendungsgebiet",
-      "patientengruppen": [
-        {
-          "pat_gr_id": "1255",
-          "wirkstoff_inn": "Blinatumomab",
-          "wirkstoff_kombination": null,
-          "datum_beschluss": "2022-01-20",
-          "datum_befristung_bis": null,
-          "bewertungstyp": "Neues Anwendungsgebiet",
-          "bewertung_anlass_satz": "Bei der vorliegenden Bewertung handelt es sich um die Nutzenbewertung eines neuen Anwendungsgebietes (AWG) für den Wirkstoff Blinatumomab.",
-          "patientengruppe": "Pädiatrische Patientinnen und Patienten im Alter von 1 Jahr oder älter mit Hochrisiko-Erstrezidiv einer Philadelphia-Chromosom-negativen, CD19-positiven B-Vorläufer-ALL im Rahmen der Konsolidierungstherapie",
-          "awg_kurz": "Die Verschlagwortung zum Anwendungsgebiet des Beschlusses wird zu einem späteren Zeitpunkt ausgewiesen.",
-          "awg_beschluss": "Blincyto wird als Monotherapie angewendet zur Behandlung von pädiatrischen Patienten im Alter von 1 Jahr oder älter mit Hochrisiko-Erstrezidiv einer Philadelphia-Chromosom-negativen, CD19- positiven B-Vorläufer-ALL im Rahmen der Konsolidierungstherapie",
-          "icd_codes": [
-            {
-              "code": "C91.01",
-              "name": "Akute lymphatische Leukämie [ALL]: In kompletter Remission"
-            },
-            {
-              "code": "C91.00",
-              "name": "Akute lymphatische Leukämie [ALL]: Ohne Angabe einer kompletten Remission"
-            }
-          ],
-          "atc_codes": [
-            "L01FX07"
-          ],
-          "pzn": [
-            "11182837"
-          ],
-          "zvt_best": null,
-          "zn_ausmass": "Erheblich",
-          "zn_wahrscheinlichkeit": "Hinweis",
-          "zn_text": "Ausmaß des Zusatznutzens und Aussagekraft der Nachweise von Blinatumomab: Hinweis auf einen erheblichen Zusatznutzen",
-          "endpunkte": {
-            "mortalitaet": {
-              "effekt": "↑↑",
-              "beschreibung": "Vorteil im Gesamtüberleben"
-            },
-            "morbiditaet": {
-              "effekt": "↑",
-              "beschreibung": "Vorteil im ereignisfreien Überleben"
-            },
-            "lebensqualitaet": {
-              "effekt": "Ø",
-              "beschreibung": "Es liegen keine Daten vor."
-            },
-            "ue": {
-              "effekt": "↑",
-              "beschreibung": "Vorteile in den Endpunkten schwere und schwerwiegende UE"
-            }
-          },
-          "quelle_url": "https://www.g-ba.de/bewertungsverfahren/nutzenbewertung/720/"
-        }
-      ]
-    },
-    {
       "id_be": "720",
       "id_be_akz": "2021-08-01-D-705",
       "url": "https://www.g-ba.de/bewertungsverfahren/nutzenbewertung/721/",
@@ -120694,8 +120442,8 @@
           "awg_beschluss": "Darzalex ist indiziert in Kombination mit Cyclophosphamid, Bortezomib und Dexamethason für die Behandlung erwachsener Patienten mit neu diagnostizierter systemischer Leicht-ketten-(AL-)Amyloidose.",
           "icd_codes": [
             {
-              "code": "E85.9",
-              "name": "Amyloidose, nicht näher bezeichnet"
+              "code": "E85.88",
+              "name": "Sonstige Amyloidose"
             }
           ],
           "atc_codes": [
@@ -121074,6 +120822,7 @@
             "19971864",
             "19971870",
             "20222524",
+            "20272605",
             "20361935",
             "20868858",
             "21033222"
@@ -121178,6 +120927,7 @@
             "20214134",
             "20214140",
             "20222524",
+            "20272605",
             "20361935",
             "20419221",
             "20419238",
@@ -121268,6 +121018,7 @@
             "20193863",
             "20214134",
             "20214140",
+            "20272605",
             "20361935",
             "20419221",
             "20419238",
@@ -133032,7 +132783,6 @@
             "17998103",
             "17998126",
             "18009817",
-            "18116944",
             "18295674",
             "18352426",
             "18367511",
@@ -133129,7 +132879,6 @@
             "17998103",
             "17998126",
             "18009817",
-            "18116944",
             "18295674",
             "18352426",
             "18367511",
@@ -135505,8 +135254,13 @@
             "19368501",
             "19408979",
             "19441356",
+            "19709853",
             "20168948",
+            "20864961",
+            "20864978",
             "20915196",
+            "20936287",
+            "20936293",
             "21037645",
             "21037651",
             "21037668",
@@ -135630,8 +135384,13 @@
             "19368501",
             "19408979",
             "19441356",
+            "19709853",
             "20168948",
+            "20864961",
+            "20864978",
             "20915196",
+            "20936287",
+            "20936293",
             "21037645",
             "21037651",
             "21037668",
@@ -135755,8 +135514,13 @@
             "19368501",
             "19408979",
             "19441356",
+            "19709853",
             "20168948",
+            "20864961",
+            "20864978",
             "20915196",
+            "20936287",
+            "20936293",
             "21037645",
             "21037651",
             "21037668",
@@ -135880,8 +135644,13 @@
             "19368501",
             "19408979",
             "19441356",
+            "19709853",
             "20168948",
+            "20864961",
+            "20864978",
             "20915196",
+            "20936287",
+            "20936293",
             "21037645",
             "21037651",
             "21037668",
@@ -136005,8 +135774,13 @@
             "19368501",
             "19408979",
             "19441356",
+            "19709853",
             "20168948",
+            "20864961",
+            "20864978",
             "20915196",
+            "20936287",
+            "20936293",
             "21037645",
             "21037651",
             "21037668",
@@ -136998,7 +136772,8 @@
             "19533710",
             "19670097",
             "19691780",
-            "20053197"
+            "20053197",
+            "20950399"
           ],
           "zvt_best": "Alectinib oder Brigatinib",
           "zn_ausmass": "Kein Zusatznutzen belegt",
@@ -138607,10 +138382,6 @@
               "name": "Zystitis, nicht näher bezeichnet"
             },
             {
-              "code": "N13.60",
-              "name": "Hydronephrose bei ureteropelviner Obstruktion mit Infektion der Niere"
-            },
-            {
               "code": "N13.66",
               "name": "Hydroureter mit Infektion der Niere"
             },
@@ -138749,6 +138520,10 @@
             {
               "code": "N30.88",
               "name": "Sonstige Zystitis"
+            },
+            {
+              "code": "N13.60",
+              "name": "Hydronephrose bei ureteropelviner Obstruktion mit Infektion der Niere"
             }
           ],
           "atc_codes": null,
@@ -139067,10 +138842,6 @@
               "name": "Hydronephrose bei Obstruktion durch Nieren- und Ureterstein, Steinlokalisation nicht näher bezeichnet, mit Infektion der Niere"
             },
             {
-              "code": "N13.60",
-              "name": "Hydronephrose bei ureteropelviner Obstruktion mit Infektion der Niere"
-            },
-            {
               "code": "N13.66",
               "name": "Hydroureter mit Infektion der Niere"
             },
@@ -139165,6 +138936,10 @@
             {
               "code": "N30.88",
               "name": "Sonstige Zystitis"
+            },
+            {
+              "code": "N13.60",
+              "name": "Hydronephrose bei ureteropelviner Obstruktion mit Infektion der Niere"
             }
           ],
           "atc_codes": null,
@@ -139283,8 +139058,8 @@
               "name": "Infektion durch Haemophilus influenzae nicht näher bezeichneter Lokalisation"
             },
             {
-              "code": "A49.8",
-              "name": "Sonstige bakterielle Infektionen nicht näher bezeichneter Lokalisation"
+              "code": "A49.85",
+              "name": "Infektion durch Pseudomonas und andere Nonfermenter nicht näher bezeichneter Lokalisation"
             }
           ],
           "atc_codes": null,
@@ -139315,16 +139090,16 @@
               "name": "Bakterielle Meningitis, nicht näher bezeichnet"
             },
             {
-              "code": "A49.9",
-              "name": "Bakterielle Infektion, nicht näher bezeichnet"
-            },
-            {
               "code": "J15.6",
               "name": "Pneumonie durch andere gramnegative Bakterien"
             },
             {
               "code": "A41.58",
               "name": "Sepsis: Sonstige gramnegative Erreger"
+            },
+            {
+              "code": "A49.88",
+              "name": "Infektion durch sonstige Bakterien nicht näher bezeichneter Lokalisation"
             }
           ],
           "atc_codes": null,
@@ -141756,7 +141531,6 @@
             "04868876",
             "04870548",
             "10946899",
-            "14447147",
             "17895099",
             "17895107",
             "17895113",
@@ -141803,7 +141577,6 @@
             "18830794",
             "18878430",
             "19056049",
-            "19116107",
             "19181139",
             "19183322",
             "19454465",
@@ -141967,7 +141740,9 @@
             "19497635",
             "19779210",
             "19825849",
-            "20057456"
+            "20057456",
+            "20823086",
+            "20823117"
           ],
           "zvt_best": "Eine optimierte Standardtherapie zur Behandlung der symptomatischen, chronischen Herzinsuffizienz mit erhaltener Ejektionsfraktion bzw. geringgradig eingeschränkter Ejektionsfraktion und der zugrundeliegenden Erkrankungen.",
           "zn_ausmass": "Gering",
@@ -142085,16 +141860,16 @@
           "awg_beschluss": "Saphnelo ist indiziert als Add-on-Therapie zur Behandlung von erwachsenen Patienten mit moderatem bis schwerem, aktivem Autoantikörper-positivem systemischem Lupus erythematodes (SLE), die bereits eine Standardtherapie erhalten.",
           "icd_codes": [
             {
-              "code": "M32.8",
-              "name": "Sonstige Formen des systemischen Lupus erythematodes"
-            },
-            {
               "code": "M32.9",
               "name": "Systemischer Lupus erythematodes, nicht näher bezeichnet"
             },
             {
               "code": "M32.1",
               "name": "Systemischer Lupus erythematodes mit Beteiligung von Organen oder Organsystemen"
+            },
+            {
+              "code": "M32.8",
+              "name": "Sonstige Formen des systemischen Lupus erythematodes"
             }
           ],
           "atc_codes": [
@@ -143920,10 +143695,6 @@
               "name": "Hydroureter mit Infektion der Niere"
             },
             {
-              "code": "N13.60",
-              "name": "Hydronephrose bei ureteropelviner Obstruktion mit Infektion der Niere"
-            },
-            {
               "code": "N13.68",
               "name": "Sonstige und nicht näher bezeichnete Pyonephrose"
             },
@@ -144006,6 +143777,10 @@
             {
               "code": "N30.88",
               "name": "Sonstige Zystitis"
+            },
+            {
+              "code": "N13.60",
+              "name": "Hydronephrose bei ureteropelviner Obstruktion mit Infektion der Niere"
             }
           ],
           "atc_codes": null,
@@ -144401,6 +144176,7 @@
             "20214134",
             "20214140",
             "20222524",
+            "20272605",
             "20361935",
             "20419221",
             "20419238",
@@ -144523,6 +144299,7 @@
             "20214134",
             "20214140",
             "20222524",
+            "20272605",
             "20361935",
             "20419221",
             "20419238",
@@ -144843,6 +144620,7 @@
             "20214134",
             "20214140",
             "20222524",
+            "20272605",
             "20361935",
             "20419221",
             "20419238",
@@ -144977,6 +144755,7 @@
             "20214134",
             "20214140",
             "20222524",
+            "20272605",
             "20361935",
             "20419221",
             "20419238",
@@ -146043,6 +145822,7 @@
             "20282779",
             "20312233",
             "20383500",
+            "20401698",
             "20411314",
             "20541672",
             "20625742",
@@ -146862,6 +146642,7 @@
             "20282779",
             "20312233",
             "20383500",
+            "20401698",
             "20411314",
             "20541672",
             "20625742",
@@ -147728,8 +147509,8 @@
               "name": "Glaukomverdacht"
             },
             {
-              "code": "H40.1",
-              "name": "Primäres Weitwinkelglaukom"
+              "code": "H40.18",
+              "name": "Sonstige Formen des primären Weitwinkelglaukoms"
             }
           ],
           "atc_codes": null,
@@ -150408,6 +150189,7 @@
             "20321522",
             "20691207",
             "20701348",
+            "20838099",
             "20949982",
             "20949999"
           ],
@@ -150519,6 +150301,7 @@
             "20321522",
             "20691207",
             "20701348",
+            "20838099",
             "20949982",
             "20949999"
           ],
@@ -151326,6 +151109,7 @@
             "20214134",
             "20214140",
             "20222524",
+            "20272605",
             "20361935",
             "20419221",
             "20419238",
@@ -151444,6 +151228,7 @@
             "20214134",
             "20214140",
             "20222524",
+            "20272605",
             "20361935",
             "20419221",
             "20419238",
@@ -155266,10 +155051,6 @@
               "name": "Spondylitis ankylosans: Mehrere Lokalisationen der Wirbelsäule"
             },
             {
-              "code": "M45.09",
-              "name": "Spondylitis ankylosans: Nicht näher bezeichnete Lokalisation"
-            },
-            {
               "code": "M45.04",
               "name": "Spondylitis ankylosans: Thorakalbereich"
             },
@@ -155288,6 +155069,10 @@
             {
               "code": "M45.08",
               "name": "Spondylitis ankylosans: Sakral- und Sakrokokzygealbereich"
+            },
+            {
+              "code": "M45.09",
+              "name": "Spondylitis ankylosans: Nicht näher bezeichnete Lokalisation"
             }
           ],
           "atc_codes": [
@@ -155444,10 +155229,6 @@
               "name": "Spondylitis ankylosans: Mehrere Lokalisationen der Wirbelsäule"
             },
             {
-              "code": "M45.09",
-              "name": "Spondylitis ankylosans: Nicht näher bezeichnete Lokalisation"
-            },
-            {
               "code": "M45.04",
               "name": "Spondylitis ankylosans: Thorakalbereich"
             },
@@ -155466,6 +155247,10 @@
             {
               "code": "M45.08",
               "name": "Spondylitis ankylosans: Sakral- und Sakrokokzygealbereich"
+            },
+            {
+              "code": "M45.09",
+              "name": "Spondylitis ankylosans: Nicht näher bezeichnete Lokalisation"
             }
           ],
           "atc_codes": [
@@ -155967,7 +155752,9 @@
             "19497635",
             "19779210",
             "19825849",
-            "20057456"
+            "20057456",
+            "20823086",
+            "20823117"
           ],
           "zvt_best": "Eine optimierte Standardtherapie zur Behandlung der chronischen Nierenerkrankung unter Berücksichtigung der Grunderkrankung und häufiger Komorbiditäten (wie Diabetes mellitus, Hypertonie, Dyslipoproteinämie, Anämie, Herzinsuffizienz).",
           "zn_ausmass": "Kein Zusatznutzen belegt",
@@ -156709,7 +156496,8 @@
             "11605338",
             "16753003",
             "19979825",
-            "20062894"
+            "20062894",
+            "20316633"
           ],
           "zvt_best": "Agalsidase alfa oder Agalsidase beta",
           "zn_ausmass": "Kein Zusatznutzen belegt",
@@ -158337,10 +158125,6 @@
               "name": "Diabetes mellitus in Verbindung mit Fehl- oder Mangelernährung [Malnutrition]: Ohne Komplikationen: Als entgleist bezeichnet"
             },
             {
-              "code": "E13.72",
-              "name": "Sonstiger näher bezeichneter Diabetes mellitus: Mit multiplen Komplikationen: Mit sonstigen multiplen Komplikationen, nicht als entgleist bezeichnet"
-            },
-            {
               "code": "E12.01",
               "name": "Diabetes mellitus in Verbindung mit Fehl- oder Mangelernährung [Malnutrition]: Mit Koma: Als entgleist bezeichnet"
             },
@@ -158415,10 +158199,6 @@
             {
               "code": "E11.21",
               "name": "Diabetes mellitus, Typ 2: Mit Nierenkomplikationen: Als entgleist bezeichnet"
-            },
-            {
-              "code": "E14.61",
-              "name": "Nicht näher bezeichneter Diabetes mellitus: Mit sonstigen näher bezeichneten Komplikationen: Als entgleist bezeichnet"
             },
             {
               "code": "E13.90",
@@ -158635,6 +158415,14 @@
             {
               "code": "E12.75",
               "name": "Diabetes mellitus in Verbindung mit Fehl- oder Mangelernährung [Malnutrition]: Mit multiplen Komplikationen: Mit diabetischem Fußsyndrom, als entgleist bezeichnet"
+            },
+            {
+              "code": "E14.61",
+              "name": "Nicht näher bezeichneter Diabetes mellitus: Mit sonstigen näher bezeichneten Komplikationen: Als entgleist bezeichnet"
+            },
+            {
+              "code": "E13.72",
+              "name": "Sonstiger näher bezeichneter Diabetes mellitus: Mit multiplen Komplikationen: Mit sonstigen multiplen Komplikationen, nicht als entgleist bezeichnet"
             }
           ],
           "atc_codes": [
@@ -158715,10 +158503,6 @@
               "name": "Diabetes mellitus in Verbindung mit Fehl- oder Mangelernährung [Malnutrition]: Ohne Komplikationen: Als entgleist bezeichnet"
             },
             {
-              "code": "E13.72",
-              "name": "Sonstiger näher bezeichneter Diabetes mellitus: Mit multiplen Komplikationen: Mit sonstigen multiplen Komplikationen, nicht als entgleist bezeichnet"
-            },
-            {
               "code": "E12.01",
               "name": "Diabetes mellitus in Verbindung mit Fehl- oder Mangelernährung [Malnutrition]: Mit Koma: Als entgleist bezeichnet"
             },
@@ -158793,10 +158577,6 @@
             {
               "code": "E11.21",
               "name": "Diabetes mellitus, Typ 2: Mit Nierenkomplikationen: Als entgleist bezeichnet"
-            },
-            {
-              "code": "E14.61",
-              "name": "Nicht näher bezeichneter Diabetes mellitus: Mit sonstigen näher bezeichneten Komplikationen: Als entgleist bezeichnet"
             },
             {
               "code": "E13.90",
@@ -159013,6 +158793,14 @@
             {
               "code": "E12.75",
               "name": "Diabetes mellitus in Verbindung mit Fehl- oder Mangelernährung [Malnutrition]: Mit multiplen Komplikationen: Mit diabetischem Fußsyndrom, als entgleist bezeichnet"
+            },
+            {
+              "code": "E14.61",
+              "name": "Nicht näher bezeichneter Diabetes mellitus: Mit sonstigen näher bezeichneten Komplikationen: Als entgleist bezeichnet"
+            },
+            {
+              "code": "E13.72",
+              "name": "Sonstiger näher bezeichneter Diabetes mellitus: Mit multiplen Komplikationen: Mit sonstigen multiplen Komplikationen, nicht als entgleist bezeichnet"
             }
           ],
           "atc_codes": [
@@ -159093,10 +158881,6 @@
               "name": "Diabetes mellitus in Verbindung mit Fehl- oder Mangelernährung [Malnutrition]: Ohne Komplikationen: Als entgleist bezeichnet"
             },
             {
-              "code": "E13.72",
-              "name": "Sonstiger näher bezeichneter Diabetes mellitus: Mit multiplen Komplikationen: Mit sonstigen multiplen Komplikationen, nicht als entgleist bezeichnet"
-            },
-            {
               "code": "E12.01",
               "name": "Diabetes mellitus in Verbindung mit Fehl- oder Mangelernährung [Malnutrition]: Mit Koma: Als entgleist bezeichnet"
             },
@@ -159171,10 +158955,6 @@
             {
               "code": "E11.21",
               "name": "Diabetes mellitus, Typ 2: Mit Nierenkomplikationen: Als entgleist bezeichnet"
-            },
-            {
-              "code": "E14.61",
-              "name": "Nicht näher bezeichneter Diabetes mellitus: Mit sonstigen näher bezeichneten Komplikationen: Als entgleist bezeichnet"
             },
             {
               "code": "E13.90",
@@ -159391,6 +159171,14 @@
             {
               "code": "E12.75",
               "name": "Diabetes mellitus in Verbindung mit Fehl- oder Mangelernährung [Malnutrition]: Mit multiplen Komplikationen: Mit diabetischem Fußsyndrom, als entgleist bezeichnet"
+            },
+            {
+              "code": "E14.61",
+              "name": "Nicht näher bezeichneter Diabetes mellitus: Mit sonstigen näher bezeichneten Komplikationen: Als entgleist bezeichnet"
+            },
+            {
+              "code": "E13.72",
+              "name": "Sonstiger näher bezeichneter Diabetes mellitus: Mit multiplen Komplikationen: Mit sonstigen multiplen Komplikationen, nicht als entgleist bezeichnet"
             }
           ],
           "atc_codes": [
@@ -159471,10 +159259,6 @@
               "name": "Diabetes mellitus in Verbindung mit Fehl- oder Mangelernährung [Malnutrition]: Ohne Komplikationen: Als entgleist bezeichnet"
             },
             {
-              "code": "E13.72",
-              "name": "Sonstiger näher bezeichneter Diabetes mellitus: Mit multiplen Komplikationen: Mit sonstigen multiplen Komplikationen, nicht als entgleist bezeichnet"
-            },
-            {
               "code": "E12.01",
               "name": "Diabetes mellitus in Verbindung mit Fehl- oder Mangelernährung [Malnutrition]: Mit Koma: Als entgleist bezeichnet"
             },
@@ -159549,10 +159333,6 @@
             {
               "code": "E11.21",
               "name": "Diabetes mellitus, Typ 2: Mit Nierenkomplikationen: Als entgleist bezeichnet"
-            },
-            {
-              "code": "E14.61",
-              "name": "Nicht näher bezeichneter Diabetes mellitus: Mit sonstigen näher bezeichneten Komplikationen: Als entgleist bezeichnet"
             },
             {
               "code": "E13.90",
@@ -159769,6 +159549,14 @@
             {
               "code": "E12.75",
               "name": "Diabetes mellitus in Verbindung mit Fehl- oder Mangelernährung [Malnutrition]: Mit multiplen Komplikationen: Mit diabetischem Fußsyndrom, als entgleist bezeichnet"
+            },
+            {
+              "code": "E14.61",
+              "name": "Nicht näher bezeichneter Diabetes mellitus: Mit sonstigen näher bezeichneten Komplikationen: Als entgleist bezeichnet"
+            },
+            {
+              "code": "E13.72",
+              "name": "Sonstiger näher bezeichneter Diabetes mellitus: Mit multiplen Komplikationen: Mit sonstigen multiplen Komplikationen, nicht als entgleist bezeichnet"
             }
           ],
           "atc_codes": [
@@ -159849,10 +159637,6 @@
               "name": "Diabetes mellitus in Verbindung mit Fehl- oder Mangelernährung [Malnutrition]: Ohne Komplikationen: Als entgleist bezeichnet"
             },
             {
-              "code": "E13.72",
-              "name": "Sonstiger näher bezeichneter Diabetes mellitus: Mit multiplen Komplikationen: Mit sonstigen multiplen Komplikationen, nicht als entgleist bezeichnet"
-            },
-            {
               "code": "E12.01",
               "name": "Diabetes mellitus in Verbindung mit Fehl- oder Mangelernährung [Malnutrition]: Mit Koma: Als entgleist bezeichnet"
             },
@@ -159927,10 +159711,6 @@
             {
               "code": "E11.21",
               "name": "Diabetes mellitus, Typ 2: Mit Nierenkomplikationen: Als entgleist bezeichnet"
-            },
-            {
-              "code": "E14.61",
-              "name": "Nicht näher bezeichneter Diabetes mellitus: Mit sonstigen näher bezeichneten Komplikationen: Als entgleist bezeichnet"
             },
             {
               "code": "E13.90",
@@ -160147,6 +159927,14 @@
             {
               "code": "E12.75",
               "name": "Diabetes mellitus in Verbindung mit Fehl- oder Mangelernährung [Malnutrition]: Mit multiplen Komplikationen: Mit diabetischem Fußsyndrom, als entgleist bezeichnet"
+            },
+            {
+              "code": "E14.61",
+              "name": "Nicht näher bezeichneter Diabetes mellitus: Mit sonstigen näher bezeichneten Komplikationen: Als entgleist bezeichnet"
+            },
+            {
+              "code": "E13.72",
+              "name": "Sonstiger näher bezeichneter Diabetes mellitus: Mit multiplen Komplikationen: Mit sonstigen multiplen Komplikationen, nicht als entgleist bezeichnet"
             }
           ],
           "atc_codes": [
@@ -160227,10 +160015,6 @@
               "name": "Diabetes mellitus in Verbindung mit Fehl- oder Mangelernährung [Malnutrition]: Ohne Komplikationen: Als entgleist bezeichnet"
             },
             {
-              "code": "E13.72",
-              "name": "Sonstiger näher bezeichneter Diabetes mellitus: Mit multiplen Komplikationen: Mit sonstigen multiplen Komplikationen, nicht als entgleist bezeichnet"
-            },
-            {
               "code": "E12.01",
               "name": "Diabetes mellitus in Verbindung mit Fehl- oder Mangelernährung [Malnutrition]: Mit Koma: Als entgleist bezeichnet"
             },
@@ -160305,10 +160089,6 @@
             {
               "code": "E11.21",
               "name": "Diabetes mellitus, Typ 2: Mit Nierenkomplikationen: Als entgleist bezeichnet"
-            },
-            {
-              "code": "E14.61",
-              "name": "Nicht näher bezeichneter Diabetes mellitus: Mit sonstigen näher bezeichneten Komplikationen: Als entgleist bezeichnet"
             },
             {
               "code": "E13.90",
@@ -160525,6 +160305,14 @@
             {
               "code": "E12.75",
               "name": "Diabetes mellitus in Verbindung mit Fehl- oder Mangelernährung [Malnutrition]: Mit multiplen Komplikationen: Mit diabetischem Fußsyndrom, als entgleist bezeichnet"
+            },
+            {
+              "code": "E14.61",
+              "name": "Nicht näher bezeichneter Diabetes mellitus: Mit sonstigen näher bezeichneten Komplikationen: Als entgleist bezeichnet"
+            },
+            {
+              "code": "E13.72",
+              "name": "Sonstiger näher bezeichneter Diabetes mellitus: Mit multiplen Komplikationen: Mit sonstigen multiplen Komplikationen, nicht als entgleist bezeichnet"
             }
           ],
           "atc_codes": [
@@ -160605,10 +160393,6 @@
               "name": "Diabetes mellitus in Verbindung mit Fehl- oder Mangelernährung [Malnutrition]: Ohne Komplikationen: Als entgleist bezeichnet"
             },
             {
-              "code": "E13.72",
-              "name": "Sonstiger näher bezeichneter Diabetes mellitus: Mit multiplen Komplikationen: Mit sonstigen multiplen Komplikationen, nicht als entgleist bezeichnet"
-            },
-            {
               "code": "E12.01",
               "name": "Diabetes mellitus in Verbindung mit Fehl- oder Mangelernährung [Malnutrition]: Mit Koma: Als entgleist bezeichnet"
             },
@@ -160683,10 +160467,6 @@
             {
               "code": "E11.21",
               "name": "Diabetes mellitus, Typ 2: Mit Nierenkomplikationen: Als entgleist bezeichnet"
-            },
-            {
-              "code": "E14.61",
-              "name": "Nicht näher bezeichneter Diabetes mellitus: Mit sonstigen näher bezeichneten Komplikationen: Als entgleist bezeichnet"
             },
             {
               "code": "E13.90",
@@ -160903,6 +160683,14 @@
             {
               "code": "E12.75",
               "name": "Diabetes mellitus in Verbindung mit Fehl- oder Mangelernährung [Malnutrition]: Mit multiplen Komplikationen: Mit diabetischem Fußsyndrom, als entgleist bezeichnet"
+            },
+            {
+              "code": "E14.61",
+              "name": "Nicht näher bezeichneter Diabetes mellitus: Mit sonstigen näher bezeichneten Komplikationen: Als entgleist bezeichnet"
+            },
+            {
+              "code": "E13.72",
+              "name": "Sonstiger näher bezeichneter Diabetes mellitus: Mit multiplen Komplikationen: Mit sonstigen multiplen Komplikationen, nicht als entgleist bezeichnet"
             }
           ],
           "atc_codes": [
@@ -160983,10 +160771,6 @@
               "name": "Diabetes mellitus in Verbindung mit Fehl- oder Mangelernährung [Malnutrition]: Ohne Komplikationen: Als entgleist bezeichnet"
             },
             {
-              "code": "E13.72",
-              "name": "Sonstiger näher bezeichneter Diabetes mellitus: Mit multiplen Komplikationen: Mit sonstigen multiplen Komplikationen, nicht als entgleist bezeichnet"
-            },
-            {
               "code": "E12.01",
               "name": "Diabetes mellitus in Verbindung mit Fehl- oder Mangelernährung [Malnutrition]: Mit Koma: Als entgleist bezeichnet"
             },
@@ -161061,10 +160845,6 @@
             {
               "code": "E11.21",
               "name": "Diabetes mellitus, Typ 2: Mit Nierenkomplikationen: Als entgleist bezeichnet"
-            },
-            {
-              "code": "E14.61",
-              "name": "Nicht näher bezeichneter Diabetes mellitus: Mit sonstigen näher bezeichneten Komplikationen: Als entgleist bezeichnet"
             },
             {
               "code": "E13.90",
@@ -161281,6 +161061,14 @@
             {
               "code": "E12.75",
               "name": "Diabetes mellitus in Verbindung mit Fehl- oder Mangelernährung [Malnutrition]: Mit multiplen Komplikationen: Mit diabetischem Fußsyndrom, als entgleist bezeichnet"
+            },
+            {
+              "code": "E14.61",
+              "name": "Nicht näher bezeichneter Diabetes mellitus: Mit sonstigen näher bezeichneten Komplikationen: Als entgleist bezeichnet"
+            },
+            {
+              "code": "E13.72",
+              "name": "Sonstiger näher bezeichneter Diabetes mellitus: Mit multiplen Komplikationen: Mit sonstigen multiplen Komplikationen, nicht als entgleist bezeichnet"
             }
           ],
           "atc_codes": [
@@ -164596,7 +164384,9 @@
             "19497635",
             "19779210",
             "19825849",
-            "20057456"
+            "20057456",
+            "20823086",
+            "20823117"
           ],
           "zvt_best": "Eine patientenindividuelle Therapie unter Berücksichtigung des HbA1c-Wertes, der Vortherapien und Komplikationen unter Auswahl von\n-\tMetformin + Humaninsulin\n-\tMetformin + Liraglutid oder Dulaglutid\n-\tMetformin + Dapagliflozin\n-\teine Eskalation der Insulintherapie: konventionelle Therapie [CT] bzw. intensivierte Insulintherapie [ICT], jeweils in Kombination mit Metformin und Liraglutid oder Dulaglutid oder Dapagliflozin",
           "zn_ausmass": "Kein Zusatznutzen belegt",
@@ -166650,7 +166440,8 @@
             "20599507",
             "20599513",
             "20769004",
-            "20769010"
+            "20769010",
+            "20851355"
           ],
           "zvt_best": "Palivizumab",
           "zn_ausmass": "Kein Zusatznutzen belegt",
@@ -166708,7 +166499,8 @@
             "20599507",
             "20599513",
             "20769004",
-            "20769010"
+            "20769010",
+            "20851355"
           ],
           "zvt_best": "Beobachtendes Abwarten",
           "zn_ausmass": "Kein Zusatznutzen belegt",
@@ -166926,7 +166718,9 @@
             "18424798",
             "18424806",
             "18424835",
-            "18424841"
+            "18424841",
+            "20368239",
+            "20368245"
           ],
           "zvt_best": "Zweckmäßige Vergleichstherapie für Gadopiclenol:\n- Gadobutrol oder Gadoteridol oder Gadotersäure",
           "zn_ausmass": "Kein Zusatznutzen belegt",
@@ -172941,6 +172735,7 @@
             "20282779",
             "20312233",
             "20383500",
+            "20401698",
             "20411314",
             "20541672",
             "20625742",
@@ -172983,12 +172778,12 @@
           "awg_beschluss": "Vabysmo wird angewendet zur Behandlung von erwachsenen Patienten mit einer Visusbeeinträchtigung aufgrund eines Makulaödems infolge eines retinalen Venenverschlusses (RVV) (Venenastverschluss [VAV] oder Zentralvenenverschluss [ZVV]).",
           "icd_codes": [
             {
-              "code": "H34.8",
-              "name": "Sonstiger Netzhautgefäßverschluss"
-            },
-            {
               "code": "H35.8",
               "name": "Sonstige näher bezeichnete Affektionen der Netzhaut"
+            },
+            {
+              "code": "H34.8",
+              "name": "Sonstiger Netzhautgefäßverschluss"
             }
           ],
           "atc_codes": [
@@ -173019,6 +172814,7 @@
             "20282779",
             "20312233",
             "20383500",
+            "20401698",
             "20411314",
             "20541672",
             "20625742",
@@ -173405,10 +173201,6 @@
               "name": "Abszess der Harnblasenwand"
             },
             {
-              "code": "N13.60",
-              "name": "Hydronephrose bei ureteropelviner Obstruktion mit Infektion der Niere"
-            },
-            {
               "code": "N13.68",
               "name": "Sonstige und nicht näher bezeichnete Pyonephrose"
             },
@@ -173499,6 +173291,10 @@
             {
               "code": "O86.3",
               "name": "Sonstige Infektionen des Urogenitaltraktes nach Entbindung"
+            },
+            {
+              "code": "N13.60",
+              "name": "Hydronephrose bei ureteropelviner Obstruktion mit Infektion der Niere"
             }
           ],
           "atc_codes": null,
@@ -173609,16 +173405,16 @@
           "awg_beschluss": "Exblifep wird zur Behandlung der folgenden Infektionen bei Erwachsenen angewendet:\n-\tKomplizierte Harnwegsinfektionen (complicated urinary tract infections, cUTI), einschließlich Pyelonephritis \n-\tNosokomiale Pneumonie (hospital-acquired pneumonia, HAP), einschließlich beatmungsassoziierter Pneumonie (ventilator associated pneumonia, VAP)\nBehandlung von Patienten mit Bakteriämie, die im Zusammenhang mit einer der oben genannten Infektionen auftritt oder wenn ein entsprechender Zusammenhang vermutet wird.\nDie offiziellen Leitlinien zum sachgemäßen Gebrauch von Antibiotika sind zu berücksichtigen.",
           "icd_codes": [
             {
-              "code": "A49.8",
-              "name": "Sonstige bakterielle Infektionen nicht näher bezeichneter Lokalisation"
-            },
-            {
-              "code": "A49.0",
-              "name": "Staphylokokkeninfektion nicht näher bezeichneter Lokalisation"
-            },
-            {
               "code": "A49.9",
               "name": "Bakterielle Infektion, nicht näher bezeichnet"
+            },
+            {
+              "code": "A49.09",
+              "name": "Infektion durch nicht näher bezeichnete Staphylokokken nicht näher bezeichneter Lokalisation"
+            },
+            {
+              "code": "A49.85",
+              "name": "Infektion durch Pseudomonas und andere Nonfermenter nicht näher bezeichneter Lokalisation"
             }
           ],
           "atc_codes": null,
@@ -176361,10 +176157,6 @@
               "name": "Tubulointerstitielle Nephritis, nicht als akut oder chronisch bezeichnet"
             },
             {
-              "code": "N13.60",
-              "name": "Hydronephrose bei ureteropelviner Obstruktion mit Infektion der Niere"
-            },
-            {
               "code": "N13.61",
               "name": "Hydronephrose bei Ureterstriktur, anderenorts nicht klassifiziert, mit Infektion der Niere"
             },
@@ -176491,6 +176283,10 @@
             {
               "code": "O23.2",
               "name": "Infektionen der Urethra in der Schwangerschaft"
+            },
+            {
+              "code": "N13.60",
+              "name": "Hydronephrose bei ureteropelviner Obstruktion mit Infektion der Niere"
             }
           ],
           "atc_codes": null,
@@ -176592,7 +176388,8 @@
             "20599507",
             "20599513",
             "20769004",
-            "20769010"
+            "20769010",
+            "20851355"
           ],
           "zvt_best": null,
           "zn_ausmass": "Kein Zusatznutzen belegt",
@@ -176650,7 +176447,8 @@
             "20599507",
             "20599513",
             "20769004",
-            "20769010"
+            "20769010",
+            "20851355"
           ],
           "zvt_best": null,
           "zn_ausmass": "Kein Zusatznutzen belegt",
@@ -180447,10 +180245,6 @@
               "name": "Tubulointerstitielle Nephritis, nicht als akut oder chronisch bezeichnet"
             },
             {
-              "code": "N13.60",
-              "name": "Hydronephrose bei ureteropelviner Obstruktion mit Infektion der Niere"
-            },
-            {
               "code": "N13.61",
               "name": "Hydronephrose bei Ureterstriktur, anderenorts nicht klassifiziert, mit Infektion der Niere"
             },
@@ -180533,6 +180327,10 @@
             {
               "code": "T83.5",
               "name": "Infektion und entzündliche Reaktion durch Prothese, Implantat oder Transplantat im Harntrakt"
+            },
+            {
+              "code": "N13.60",
+              "name": "Hydronephrose bei ureteropelviner Obstruktion mit Infektion der Niere"
             }
           ],
           "atc_codes": null,
@@ -180746,8 +180544,13 @@
             "19368501",
             "19408979",
             "19441356",
+            "19709853",
             "20168948",
+            "20864961",
+            "20864978",
             "20915196",
+            "20936287",
+            "20936293",
             "21037645",
             "21037651",
             "21037668",
@@ -180871,8 +180674,13 @@
             "19368501",
             "19408979",
             "19441356",
+            "19709853",
             "20168948",
+            "20864961",
+            "20864978",
             "20915196",
+            "20936287",
+            "20936293",
             "21037645",
             "21037651",
             "21037668",
@@ -180996,8 +180804,13 @@
             "19368501",
             "19408979",
             "19441356",
+            "19709853",
             "20168948",
+            "20864961",
+            "20864978",
             "20915196",
+            "20936287",
+            "20936293",
             "21037645",
             "21037651",
             "21037668",
@@ -182131,10 +181944,6 @@
               "name": "Hydronephrose bei Obstruktion durch Ureterstein mit Infektion der Niere"
             },
             {
-              "code": "N13.60",
-              "name": "Hydronephrose bei ureteropelviner Obstruktion mit Infektion der Niere"
-            },
-            {
               "code": "N13.61",
               "name": "Hydronephrose bei Ureterstriktur, anderenorts nicht klassifiziert, mit Infektion der Niere"
             },
@@ -182161,6 +181970,10 @@
             {
               "code": "N30.88",
               "name": "Sonstige Zystitis"
+            },
+            {
+              "code": "N13.60",
+              "name": "Hydronephrose bei ureteropelviner Obstruktion mit Infektion der Niere"
             }
           ],
           "atc_codes": null,
@@ -182411,12 +182224,12 @@
               "name": "Bakterielle Infektion, nicht näher bezeichnet"
             },
             {
-              "code": "A49.8",
-              "name": "Sonstige bakterielle Infektionen nicht näher bezeichneter Lokalisation"
+              "code": "A49.09",
+              "name": "Infektion durch nicht näher bezeichnete Staphylokokken nicht näher bezeichneter Lokalisation"
             },
             {
-              "code": "A49.0",
-              "name": "Staphylokokkeninfektion nicht näher bezeichneter Lokalisation"
+              "code": "A49.85",
+              "name": "Infektion durch Pseudomonas und andere Nonfermenter nicht näher bezeichneter Lokalisation"
             }
           ],
           "atc_codes": null,
@@ -183091,7 +182904,9 @@
           ],
           "pzn": [
             "19210929",
-            "19210935"
+            "19210935",
+            "20160295",
+            "20160303"
           ],
           "zvt_best": "Afatinib (nur für Patientinnen und Patienten mit der aktivierenden EGFR-Mutation Deletion im Exon-19) oder Osimertinib",
           "zn_ausmass": "Gering",
@@ -183717,6 +183532,9 @@
             "19720010",
             "19743956",
             "19743962",
+            "19770143",
+            "19770166",
+            "19770172",
             "19863264",
             "19863270",
             "19878969",
@@ -183930,6 +183748,9 @@
             "19720010",
             "19743956",
             "19743962",
+            "19770143",
+            "19770166",
+            "19770172",
             "19863264",
             "19863270",
             "19878969",
@@ -184406,7 +184227,8 @@
             "20599507",
             "20599513",
             "20769004",
-            "20769010"
+            "20769010",
+            "20851355"
           ],
           "zvt_best": "Beobachtendes Abwarten",
           "zn_ausmass": "Beträchtlich",
@@ -184495,140 +184317,6 @@
             }
           },
           "quelle_url": "https://www.g-ba.de/bewertungsverfahren/nutzenbewertung/1142/"
-        }
-      ]
-    },
-    {
-      "id_be": "1216",
-      "id_be_akz": "2025-03-01-D-1178",
-      "url": "https://www.g-ba.de/bewertungsverfahren/nutzenbewertung/1185/",
-      "handelsname": "Blincyto",
-      "pharmazeutischer_unternehmer": "Amgen GmbH",
-      "therapeutisches_gebiet_text": "akute lymphatische Leukämie (onkologische Erkrankungen)",
-      "therapiegebiet": "onkologische Erkrankungen",
-      "therapiegebiet_atc": "Onkologie",
-      "orphan_drug": true,
-      "atmp": false,
-      "reg_status": "Beschluss_orph",
-      "bewertungstyp": "Neues Anwendungsgebiet",
-      "patientengruppen": [
-        {
-          "pat_gr_id": "2184",
-          "wirkstoff_inn": "Blinatumomab",
-          "wirkstoff_kombination": null,
-          "datum_beschluss": "2025-08-21",
-          "datum_befristung_bis": null,
-          "bewertungstyp": "Neues Anwendungsgebiet",
-          "bewertung_anlass_satz": "Bei der vorliegenden Bewertung handelt es sich um die Nutzenbewertung eines neuen Anwendungsgebietes für den Wirkstoff Blinatumomab.",
-          "patientengruppe": "pädiatrischen Patienten im Alter ≥ 1 Monat bis < 1 Jahr mit Hochrisiko-Erstrezidiv einer Philadelphia-Chromosom-negativen, CD19-positiven B-Zell-Vorläufer-ALL im Rahmen der Konsolidierungstherapie",
-          "awg_kurz": "Die Verschlagwortung zum Anwendungsgebiet des Beschlusses wird zu einem späteren Zeitpunkt ausgewiesen.",
-          "awg_beschluss": "Blincyto wird als Monotherapie angewendet zur Behandlung von pädiatrischen Patienten im Alter ≥ 1 Monat bis < 1 Jahr mit Hochrisiko-Erstrezidiv einer Philadelphia-Chromosom-negativen, CD19-positiven B-Zell-Vorläufer-ALL im Rahmen der Konsolidierungstherapie.",
-          "icd_codes": [
-            {
-              "code": "C91.00",
-              "name": "Akute lymphatische Leukämie [ALL]: Ohne Angabe einer kompletten Remission"
-            },
-            {
-              "code": "C91.01",
-              "name": "Akute lymphatische Leukämie [ALL]: In kompletter Remission"
-            }
-          ],
-          "atc_codes": [
-            "L01FX07"
-          ],
-          "pzn": [
-            "11182837"
-          ],
-          "zvt_best": null,
-          "zn_ausmass": "Nicht quantifizierbar",
-          "zn_wahrscheinlichkeit": "Anhaltspunkt",
-          "zn_text": "Ausmaß des Zusatznutzens und Aussagekraft der Nachweise von  Blinatumomab: Anhaltspunkt für einen nicht quantifizierbaren Zusatznutzen, weil die wissenschaftliche Datengrundlage eine Quantifizierung nicht zulässt.",
-          "endpunkte": {
-            "mortalitaet": {
-              "effekt": "↑",
-              "beschreibung": "Vorteil im Gesamtüberleben.(Evidenzübertragung der Ergebnisse von Kindern und Jugendlichen ≥ 1 Jahr bis < 18 Jahren)"
-            },
-            "morbiditaet": {
-              "effekt": "↑",
-              "beschreibung": "Vorteil im Ereignisfreien Überleben. (Evidenzübertragung der Ergebnisse von Kindern und Jugendlichen ≥ 1 Jahr bis < 18 Jahren)"
-            },
-            "lebensqualitaet": {
-              "effekt": "Ø",
-              "beschreibung": "Es liegen keine Daten vor."
-            },
-            "ue": {
-              "effekt": "↑",
-              "beschreibung": "Vorteile in den Endpunkten schwere und schwerwiegende UE (Evidenzübertragung der Ergebnisse von Kindern und Jugendlichen ≥ 1 Jahr bis < 18 Jahren)"
-            }
-          },
-          "quelle_url": "https://www.g-ba.de/bewertungsverfahren/nutzenbewertung/1185/"
-        }
-      ]
-    },
-    {
-      "id_be": "1217",
-      "id_be_akz": "2025-03-01-D-1177",
-      "url": "https://www.g-ba.de/bewertungsverfahren/nutzenbewertung/1184/",
-      "handelsname": "Blincyto",
-      "pharmazeutischer_unternehmer": "Amgen GmbH",
-      "therapeutisches_gebiet_text": "akute lymphatische Leukämie (onkologische Erkrankungen)",
-      "therapiegebiet": "onkologische Erkrankungen",
-      "therapiegebiet_atc": "Onkologie",
-      "orphan_drug": true,
-      "atmp": false,
-      "reg_status": "Beschluss_orph",
-      "bewertungstyp": "Neues Anwendungsgebiet",
-      "patientengruppen": [
-        {
-          "pat_gr_id": "2185",
-          "wirkstoff_inn": "Blinatumomab",
-          "wirkstoff_kombination": null,
-          "datum_beschluss": "2025-08-21",
-          "datum_befristung_bis": null,
-          "bewertungstyp": "Neues Anwendungsgebiet",
-          "bewertung_anlass_satz": "Bei der vorliegenden Bewertung handelt es sich um die Nutzenbewertung eines neuen Anwendungsgebietes (AWG) für den Wirkstoff Blinatumomab.",
-          "patientengruppe": "Pädiatrische Patienten im Alter von ≥ 1 Monat bis < 1 Jahr mit Philadelphia-Chromosom-negativer, CD19-positiver B-Zell-Vorläufer-ALL, die refraktär ist oder nach mindestens zwei vorangegangenen Therapien rezidiviert ist oder nach vorangegangener allogener hämatopoetischer Stammzelltransplantation rezidiviert ist",
-          "awg_kurz": "Die Verschlagwortung zum Anwendungsgebiet des Beschlusses wird zu einem späteren Zeitpunkt ausgewiesen.",
-          "awg_beschluss": "Blincyto wird als Monotherapie angewendet zur Behandlung von pädiatrischen Patienten im Alter von  ≥ 1 Monat bis < 1 Jahr mit Philadelphia-Chromosom-negativer, CD19-positiver B-Zell-Vorläufer-ALL, die refraktär ist oder nach mindestens zwei vorangegangenen Therapien rezidiviert ist oder nach vorangegangener allogener hämatopoetischer Stammzelltransplantation rezidiviert ist.",
-          "icd_codes": [
-            {
-              "code": "C91.00",
-              "name": "Akute lymphatische Leukämie [ALL]: Ohne Angabe einer kompletten Remission"
-            },
-            {
-              "code": "C91.01",
-              "name": "Akute lymphatische Leukämie [ALL]: In kompletter Remission"
-            }
-          ],
-          "atc_codes": [
-            "L01FX07"
-          ],
-          "pzn": [
-            "11182837"
-          ],
-          "zvt_best": null,
-          "zn_ausmass": "Nicht quantifizierbar",
-          "zn_wahrscheinlichkeit": "Anhaltspunkt",
-          "zn_text": "Ausmaß des Zusatznutzens und Aussagekraft der Nachweise von  Blinatumomab: Anhaltspunkt für einen nicht quantifizierbaren Zusatznutzen, weil die wissenschaftliche Datengrundlage eine Quantifizierung nicht zulässt.",
-          "endpunkte": {
-            "mortalitaet": {
-              "effekt": "Ø",
-              "beschreibung": "Es liegen keine Daten vor."
-            },
-            "morbiditaet": {
-              "effekt": "Ø",
-              "beschreibung": "Es liegen keine Daten vor."
-            },
-            "lebensqualitaet": {
-              "effekt": "Ø",
-              "beschreibung": "Es liegen keine Daten vor."
-            },
-            "ue": {
-              "effekt": "Ø",
-              "beschreibung": "Es liegen keine Daten vor."
-            }
-          },
-          "quelle_url": "https://www.g-ba.de/bewertungsverfahren/nutzenbewertung/1184/"
         }
       ]
     },
@@ -190231,73 +189919,6 @@
       ]
     },
     {
-      "id_be": "1245",
-      "id_be_akz": "2025-03-01-D-1179",
-      "url": "https://www.g-ba.de/bewertungsverfahren/nutzenbewertung/1186/",
-      "handelsname": "Blincyto",
-      "pharmazeutischer_unternehmer": "Amgen GmbH",
-      "therapeutisches_gebiet_text": "akute lymphatische Leukämie (onkologische Erkrankungen)",
-      "therapiegebiet": "onkologische Erkrankungen",
-      "therapiegebiet_atc": "Onkologie",
-      "orphan_drug": true,
-      "atmp": false,
-      "reg_status": "Beschluss_orph",
-      "bewertungstyp": "Neues Anwendungsgebiet",
-      "patientengruppen": [
-        {
-          "pat_gr_id": "2221",
-          "wirkstoff_inn": "Blinatumomab",
-          "wirkstoff_kombination": null,
-          "datum_beschluss": "2025-08-21",
-          "datum_befristung_bis": null,
-          "bewertungstyp": "Neues Anwendungsgebiet",
-          "bewertung_anlass_satz": "Bei der vorliegenden Bewertung handelt es sich um die Nutzenbewertung eines neuen Anwendungsgebiets des Arzneimittels Blincyto mit dem Wirkstoff Blinatumomab.",
-          "patientengruppe": "Erwachsene mit neu diagnostizierter Philadelphia-Chromosom-negativer, CD19-positiver B-Zell-Vorläufer-ALL; Konsolidierungstherapie",
-          "awg_kurz": "Die Verschlagwortung zum Anwendungsgebiet des Beschlusses wird zu einem späteren Zeitpunkt ausgewiesen.",
-          "awg_beschluss": "Blincyto wird als Monotherapie angewendet zur Behandlung von erwachsenen Patienten mit neu diagnostizierter Philadelphia-Chromosom-negativer, CD19-positiver B-Zell-Vorläufer-ALL im Rahmen der Konsolidierungstherapie.",
-          "icd_codes": [
-            {
-              "code": "C91.00",
-              "name": "Akute lymphatische Leukämie [ALL]: Ohne Angabe einer kompletten Remission"
-            },
-            {
-              "code": "C91.01",
-              "name": "Akute lymphatische Leukämie [ALL]: In kompletter Remission"
-            }
-          ],
-          "atc_codes": [
-            "L01FX07"
-          ],
-          "pzn": [
-            "11182837"
-          ],
-          "zvt_best": null,
-          "zn_ausmass": "Beträchtlich",
-          "zn_wahrscheinlichkeit": "Anhaltspunkt",
-          "zn_text": "Ausmaß des Zusatznutzens und Aussagekraft der Nachweise von Blinatumomab als Monotherapie: Anhaltspunkt für einen beträchtlichen Zusatznutzen",
-          "endpunkte": {
-            "mortalitaet": {
-              "effekt": "↑↑",
-              "beschreibung": "Vorteil im Gesamtüberleben."
-            },
-            "morbiditaet": {
-              "effekt": "↑",
-              "beschreibung": "Vorteil im Rezidivfreien Überleben."
-            },
-            "lebensqualitaet": {
-              "effekt": "Ø",
-              "beschreibung": "Es liegen keine Daten vor."
-            },
-            "ue": {
-              "effekt": "↔",
-              "beschreibung": "Es liegen keine bewertbaren Daten für SUE vor. Kein für die Nutzenbewertung relevanter Unterschied bei schweren UE. Im Detail Vor- und Nachteile beim spezifischen UE. Im Detail zeigt sich ein Nachteil für neurologische Ereignisse (UE von besonderem Interesse)"
-            }
-          },
-          "quelle_url": "https://www.g-ba.de/bewertungsverfahren/nutzenbewertung/1186/"
-        }
-      ]
-    },
-    {
       "id_be": "1247",
       "id_be_akz": "2025-05-15-D-1207",
       "url": "https://www.g-ba.de/bewertungsverfahren/nutzenbewertung/1221/",
@@ -190655,6 +190276,7 @@
             "20214134",
             "20214140",
             "20222524",
+            "20272605",
             "20361935",
             "20419221",
             "20419238",
@@ -190757,6 +190379,7 @@
             "20214134",
             "20214140",
             "20222524",
+            "20272605",
             "20361935",
             "20419221",
             "20419238",
@@ -190828,8 +190451,8 @@
               "name": "Organbegrenzte Amyloidose"
             },
             {
-              "code": "E85.8",
-              "name": "Sonstige Amyloidose"
+              "code": "E85.80",
+              "name": "Wildtyp-ATTR-Amyloidose [wtATTR]"
             },
             {
               "code": "E85.9",
@@ -192580,12 +192203,12 @@
               "name": "Bösartige Neubildung: Urachus"
             },
             {
-              "code": "C67.8",
-              "name": "Bösartige Neubildung: Harnblase, mehrere Teilbereiche überlappend"
-            },
-            {
               "code": "C67.9",
               "name": "Bösartige Neubildung: Harnblase, nicht näher bezeichnet"
+            },
+            {
+              "code": "C67.8",
+              "name": "Bösartige Neubildung: Harnblase, mehrere Teilbereiche überlappend"
             }
           ],
           "atc_codes": [
@@ -193451,16 +193074,8 @@
               "name": "Hautabszess, Furunkel und Karbunkel am Gesäß"
             },
             {
-              "code": "A49.1",
-              "name": "Streptokokken- und Enterokokkeninfektion nicht näher bezeichneter Lokalisation"
-            },
-            {
               "code": "A26.0",
               "name": "Haut-Erysipeloid"
-            },
-            {
-              "code": "A49.0",
-              "name": "Staphylokokkeninfektion nicht näher bezeichneter Lokalisation"
             },
             {
               "code": "K61.4",
@@ -193477,10 +193092,6 @@
             {
               "code": "L08.0",
               "name": "Pyodermie"
-            },
-            {
-              "code": "L01.0",
-              "name": "Impetigo contagiosa [jeder Erreger] [jede Lokalisation]"
             },
             {
               "code": "L02.0",
@@ -193537,6 +193148,18 @@
             {
               "code": "L00.1",
               "name": "Staphylococcal scalded skin syndrome [SSS-Syndrom]: Befall von 30 % der Körperoberfläche und mehr"
+            },
+            {
+              "code": "A49.09",
+              "name": "Infektion durch nicht näher bezeichnete Staphylokokken nicht näher bezeichneter Lokalisation"
+            },
+            {
+              "code": "A49.19",
+              "name": "Infektion durch nicht näher bezeichnete Streptokokken nicht näher bezeichneter Lokalisation"
+            },
+            {
+              "code": "L01.0",
+              "name": "Impetigo contagiosa [jeder Erreger] [jede Lokalisation]"
             }
           ],
           "atc_codes": [
@@ -196963,7 +196586,10 @@
             "20596288",
             "20827204",
             "20827210",
-            "20827227"
+            "20827227",
+            "21009560",
+            "21010669",
+            "21010681"
           ],
           "zvt_best": "− Ruxolitinib\noder\n− Fedratinib",
           "zn_ausmass": "Kein Zusatznutzen belegt",
@@ -197045,7 +196671,10 @@
             "20596288",
             "20827204",
             "20827210",
-            "20827227"
+            "20827227",
+            "21009560",
+            "21010669",
+            "21010681"
           ],
           "zvt_best": "Fedratinib",
           "zn_ausmass": "Kein Zusatznutzen belegt",
@@ -198762,12 +198391,12 @@
               "name": "Organbegrenzte Amyloidose"
             },
             {
-              "code": "E85.9",
-              "name": "Amyloidose, nicht näher bezeichnet"
-            },
-            {
               "code": "E85.1",
               "name": "Neuropathische heredofamiliäre Amyloidose"
+            },
+            {
+              "code": "E85.9",
+              "name": "Amyloidose, nicht näher bezeichnet"
             }
           ],
           "atc_codes": [
@@ -202189,16 +201818,16 @@
               "name": "Bakterielle Infektion, nicht näher bezeichnet"
             },
             {
-              "code": "A49.8",
-              "name": "Sonstige bakterielle Infektionen nicht näher bezeichneter Lokalisation"
-            },
-            {
               "code": "A49.1",
               "name": "Streptokokken- und Enterokokkeninfektion nicht näher bezeichneter Lokalisation"
             },
             {
               "code": "A49.0",
               "name": "Staphylokokkeninfektion nicht näher bezeichneter Lokalisation"
+            },
+            {
+              "code": "A49.85",
+              "name": "Infektion durch Pseudomonas und andere Nonfermenter nicht näher bezeichneter Lokalisation"
             }
           ],
           "atc_codes": null,
@@ -202237,8 +201866,8 @@
               "name": "Bakterielle Meningitis, nicht näher bezeichnet"
             },
             {
-              "code": "A49.9",
-              "name": "Bakterielle Infektion, nicht näher bezeichnet"
+              "code": "A49.88",
+              "name": "Infektion durch sonstige Bakterien nicht näher bezeichneter Lokalisation"
             }
           ],
           "atc_codes": null,
@@ -202293,7 +201922,9 @@
             "18424798",
             "18424806",
             "18424835",
-            "18424841"
+            "18424841",
+            "20368239",
+            "20368245"
           ],
           "zvt_best": "Gadotersäure oder Gadobutrol oder Gadoteridol",
           "zn_ausmass": "Kein Zusatznutzen belegt",
@@ -202419,9 +202050,7 @@
           "atc_codes": [
             "L04AG13"
           ],
-          "pzn": [
-            "19694005"
-          ],
+          "pzn": null,
           "zvt_best": "- Individualisierte Therapie unter Auswahl von\n•\tMethylprednisolon \n•\tMethylprednisolon in Kombination mit Mycophenolat Mofetil",
           "zn_ausmass": "Kein Zusatznutzen belegt",
           "zn_wahrscheinlichkeit": null,
@@ -202466,9 +202095,7 @@
           "atc_codes": [
             "L04AG13"
           ],
-          "pzn": [
-            "19694005"
-          ],
+          "pzn": null,
           "zvt_best": "- Individualisierte Therapie unter Auswahl von\n•\tMethylprednisolon \n•\tGlukokortikoiden in Kombination mit orbitaler Strahlentherapie, Cyclosporin oder Azathioprin\n•\tRituximab (Monotherapie)",
           "zn_ausmass": "Kein Zusatznutzen belegt",
           "zn_wahrscheinlichkeit": null,
@@ -202513,9 +202140,7 @@
           "atc_codes": [
             "L04AG13"
           ],
-          "pzn": [
-            "19694005"
-          ],
+          "pzn": null,
           "zvt_best": "Beobachtendes Abwarten",
           "zn_ausmass": "Kein Zusatznutzen belegt",
           "zn_wahrscheinlichkeit": null,
@@ -203365,6 +202990,7 @@
             "20321522",
             "20691207",
             "20701348",
+            "20838099",
             "20949982",
             "20949999"
           ],
@@ -203824,6 +203450,106 @@
             }
           },
           "quelle_url": "https://www.g-ba.de/bewertungsverfahren/nutzenbewertung/1330/"
+        }
+      ]
+    },
+    {
+      "id_be": "1364",
+      "id_be_akz": "2026-05-15-D-1319",
+      "url": "https://www.g-ba.de/bewertungsverfahren/nutzenbewertung/1342/",
+      "handelsname": "Ojemda",
+      "pharmazeutischer_unternehmer": "Ipsen Pharma GmbH",
+      "therapeutisches_gebiet_text": "Malignes Gliom (onkologische Erkrankungen)",
+      "therapiegebiet": "onkologische Erkrankungen",
+      "therapiegebiet_atc": null,
+      "orphan_drug": true,
+      "atmp": false,
+      "reg_status": "Beschluss_orph",
+      "bewertungstyp": "Erstbewertung",
+      "patientengruppen": [
+        {
+          "pat_gr_id": "2402",
+          "wirkstoff_inn": "Tovorafenib",
+          "wirkstoff_kombination": null,
+          "datum_beschluss": "2026-11-05",
+          "datum_befristung_bis": null,
+          "bewertungstyp": "Erstbewertung",
+          "bewertung_anlass_satz": "Bei der vorliegenden Nutzenbewertung handelt es sich um die Nutzenbewertung des neuen Arzneimittels Ojemda mit dem Wirkstoff Tovorafenib.",
+          "patientengruppe": "Patientinnen und Patienten ab 6 Monaten mit pädiatrischem niedrig-gradig malignem Gliom mit einer BRAF-Fusion oder -Umlagerung oder einer BRAF-V600-Mutation und Progress nach einer oder mehreren vorherigen systemischen Therapien",
+          "awg_kurz": "Die Verschlagwortung zum Anwendungsgebiet des Beschlusses wird zu einem späteren Zeitpunkt ausgewiesen.",
+          "awg_beschluss": "Ojemda wird angewendet als Monotherapie für die Behandlung von Patienten ab 6 Monaten mit pädiatrischem niedrig-gradig malignem Gliom mit einer BRAF-Fusion oder -Umlagerung oder einer BRAF-V600-Mutation, die nach ein oder mehreren systemischen Therapien progredient sind (zur Patientenauswahl auf Grundlage von Biomarkern siehe Abschnitt 4.2.).",
+          "icd_codes": [
+            {
+              "code": "C71.0",
+              "name": "Bösartige Neubildung: Zerebrum, ausgenommen Hirnlappen und Ventrikel"
+            },
+            {
+              "code": "C71.1",
+              "name": "Bösartige Neubildung: Frontallappen"
+            },
+            {
+              "code": "C71.2",
+              "name": "Bösartige Neubildung: Temporallappen"
+            },
+            {
+              "code": "C71.3",
+              "name": "Bösartige Neubildung: Parietallappen"
+            },
+            {
+              "code": "C71.4",
+              "name": "Bösartige Neubildung: Okzipitallappen"
+            },
+            {
+              "code": "C71.5",
+              "name": "Bösartige Neubildung: Hirnventrikel"
+            },
+            {
+              "code": "C71.6",
+              "name": "Bösartige Neubildung: Zerebellum"
+            },
+            {
+              "code": "C71.7",
+              "name": "Bösartige Neubildung: Hirnstamm"
+            },
+            {
+              "code": "C71.8",
+              "name": "Bösartige Neubildung: Gehirn, mehrere Teilbereiche überlappend"
+            },
+            {
+              "code": "C71.9",
+              "name": "Bösartige Neubildung: Gehirn, nicht näher bezeichnet"
+            }
+          ],
+          "atc_codes": null,
+          "pzn": [
+            "20319471",
+            "20319488",
+            "20319494",
+            "20319525"
+          ],
+          "zvt_best": null,
+          "zn_ausmass": "Nicht quantifizierbar",
+          "zn_wahrscheinlichkeit": "Anhaltspunkt",
+          "zn_text": "Ausmaß des Zusatznutzens und Aussagekraft der Nachweise von Tovorafenib: Anhaltspunkt für einen nicht quantifizierbaren Zusatznutzen, weil die wissenschaftliche Datengrundlage eine Quantifizierung nicht zulässt.",
+          "endpunkte": {
+            "mortalitaet": {
+              "effekt": "n.b.",
+              "beschreibung": "Die Daten sind nicht bewertbar."
+            },
+            "morbiditaet": {
+              "effekt": "n.b.",
+              "beschreibung": "Die Daten sind nicht bewertbar."
+            },
+            "lebensqualitaet": {
+              "effekt": "n.b.",
+              "beschreibung": "Die Daten sind nicht bewertbar."
+            },
+            "ue": {
+              "effekt": "n.b.",
+              "beschreibung": "Die Daten sind nicht bewertbar."
+            }
+          },
+          "quelle_url": "https://www.g-ba.de/bewertungsverfahren/nutzenbewertung/1342/"
         }
       ]
     },
@@ -204317,6 +204043,7 @@
           ],
           "pzn": [
             "13967057",
+            "14443698",
             "17890831",
             "17890860"
           ],
@@ -204366,6 +204093,7 @@
           ],
           "pzn": [
             "13967057",
+            "14443698",
             "17890831",
             "17890860"
           ],
@@ -204392,6 +204120,406 @@
             }
           },
           "quelle_url": "https://www.g-ba.de/bewertungsverfahren/nutzenbewertung/1340/"
+        }
+      ]
+    },
+    {
+      "id_be": "1375",
+      "id_be_akz": "2026-05-15-D-1258",
+      "url": "https://www.g-ba.de/bewertungsverfahren/nutzenbewertung/1290/",
+      "handelsname": "Dupixent",
+      "pharmazeutischer_unternehmer": "Sanofi-Aventis Deutschland GmbH",
+      "therapeutisches_gebiet_text": "Urtikaria (Hauterkrankungen)",
+      "therapiegebiet": "Hauterkrankungen",
+      "therapiegebiet_atc": "Dermatologie",
+      "orphan_drug": false,
+      "atmp": false,
+      "reg_status": "Beschluss_reg",
+      "bewertungstyp": "Neues Anwendungsgebiet",
+      "patientengruppen": [
+        {
+          "pat_gr_id": "2415",
+          "wirkstoff_inn": "Dupilumab",
+          "wirkstoff_kombination": "ggf. in Kombination mit H1-Antihistaminika der 2. Generation",
+          "datum_beschluss": "2026-11-05",
+          "datum_befristung_bis": null,
+          "bewertungstyp": "Neues Anwendungsgebiet",
+          "bewertung_anlass_satz": "Bei der vorliegenden Bewertung handelt es sich um die Nutzenbewertung eines neuen Anwendungsgebietes für den Wirkstoff Dupilumab.",
+          "patientengruppe": "Erwachsene und Jugendliche ab 12 Jahren mit mittelschwerer bis schwerer chronischer spontaner Urtikaria, die auf eine Behandlung mit H1-Antihistaminika unzureichend ansprechen und im Rahmen ihrer CSU-Therapie bisher keine Anti-IgE-Antikörper erhalten haben",
+          "awg_kurz": "Die Verschlagwortung zum Anwendungsgebiet des Beschlusses wird zu einem späteren Zeitpunkt ausgewiesen.",
+          "awg_beschluss": "Dupixent ist angezeigt zur Behandlung von mittelschwerer bis schwerer CSU bei Erwachsenen und Jugendlichen (ab 12 Jahren), die auf eine Behandlung mit H1-Antihistaminika unzureichend ansprechen und im Rahmen ihrer CSU-Therapie bisher keine Anti-IgE-Antikörper erhalten haben.",
+          "icd_codes": [
+            {
+              "code": "L50.1",
+              "name": "Idiopathische Urtikaria"
+            },
+            {
+              "code": "L50.8",
+              "name": "Sonstige Urtikaria"
+            },
+            {
+              "code": "L50.9",
+              "name": "Urtikaria, nicht näher bezeichnet"
+            }
+          ],
+          "atc_codes": [
+            "D11AH05"
+          ],
+          "pzn": [
+            "12727279",
+            "12727291",
+            "14350117",
+            "14350123",
+            "14350152",
+            "14350169",
+            "14350175",
+            "14350181",
+            "16488392",
+            "16666913",
+            "16666942",
+            "16769903",
+            "16804410",
+            "16804427",
+            "16804433",
+            "16814526",
+            "16879081",
+            "16879098",
+            "18458478",
+            "18458484",
+            "18458490",
+            "18458509",
+            "18676206",
+            "18875070",
+            "18875087",
+            "19117897",
+            "19281898",
+            "19300466",
+            "19300472",
+            "19382145",
+            "19387220",
+            "19387237",
+            "19462246",
+            "19462252",
+            "19554528",
+            "19554534",
+            "19859630",
+            "19859676",
+            "19889200"
+          ],
+          "zvt_best": "Omalizumab, in Kombination mit H1-Antihistaminika der 2. Generation",
+          "zn_ausmass": "Kein Zusatznutzen belegt",
+          "zn_wahrscheinlichkeit": null,
+          "zn_text": "Ausmaß und Wahrscheinlichkeit des Zusatznutzens von  Dupilumab gegenüber der zweckmäßigen Vergleichstherapie: Ein Zusatznutzen ist nicht belegt.",
+          "endpunkte": {
+            "mortalitaet": {
+              "effekt": "Ø",
+              "beschreibung": "Es liegen keine Daten vor."
+            },
+            "morbiditaet": {
+              "effekt": "Ø",
+              "beschreibung": "Es liegen keine Daten vor."
+            },
+            "lebensqualitaet": {
+              "effekt": "Ø",
+              "beschreibung": "Es liegen keine Daten vor."
+            },
+            "ue": {
+              "effekt": "Ø",
+              "beschreibung": "Es liegen keine Daten vor."
+            }
+          },
+          "quelle_url": "https://www.g-ba.de/bewertungsverfahren/nutzenbewertung/1290/"
+        }
+      ]
+    },
+    {
+      "id_be": "1376",
+      "id_be_akz": "2026-05-15-D-1309",
+      "url": "https://www.g-ba.de/bewertungsverfahren/nutzenbewertung/1341/",
+      "handelsname": "Dupixent",
+      "pharmazeutischer_unternehmer": "Sanofi-Aventis Deutschland GmbH",
+      "therapeutisches_gebiet_text": "Urtikaria (Hauterkrankungen)",
+      "therapiegebiet": "Hauterkrankungen",
+      "therapiegebiet_atc": "Dermatologie",
+      "orphan_drug": false,
+      "atmp": false,
+      "reg_status": "Beschluss_reg",
+      "bewertungstyp": "Neues Anwendungsgebiet",
+      "patientengruppen": [
+        {
+          "pat_gr_id": "2416",
+          "wirkstoff_inn": "Dupilumab",
+          "wirkstoff_kombination": "ggf. in Kombination mit H1-Antihistaminika der 2. Generation",
+          "datum_beschluss": "2026-11-05",
+          "datum_befristung_bis": null,
+          "bewertungstyp": "Neues Anwendungsgebiet",
+          "bewertung_anlass_satz": "Bei der vorliegenden Bewertung handelt es sich um die Nutzenbewertung eines neuen Anwendungsgebietes für den Wirkstoff Dupilumab.",
+          "patientengruppe": "Kinder im Alter von ≥ 2 Jahren bis < 12 Jahren mit mittelschwerer bis schwerer chronischer spontaner Urtikaria, die auf eine Behandlung mit H1-Antihistaminika unzureichend ansprechen und im Rahmen ihrer CSU-Therapie bisher keine Anti-IgE-Antikörper erhalten haben",
+          "awg_kurz": "Die Verschlagwortung zum Anwendungsgebiet des Beschlusses wird zu einem späteren Zeitpunkt ausgewiesen.",
+          "awg_beschluss": "Dupixent ist angezeigt zur Behandlung von mittelschwerer bis schwerer CSU bei Kindern von 2-11 Jahren, die auf eine Behandlung mit H1-Antihistaminika unzureichend ansprechen und im Rahmen ihrer CSU-Therapie bisher keine Anti-IgE-Antikörper erhalten haben.",
+          "icd_codes": [
+            {
+              "code": "L50.1",
+              "name": "Idiopathische Urtikaria"
+            },
+            {
+              "code": "L50.8",
+              "name": "Sonstige Urtikaria"
+            },
+            {
+              "code": "L50.9",
+              "name": "Urtikaria, nicht näher bezeichnet"
+            },
+            {
+              "code": "T78.3",
+              "name": "Angioneurotisches Ödem"
+            }
+          ],
+          "atc_codes": [
+            "D11AH05"
+          ],
+          "pzn": [
+            "12727279",
+            "12727291",
+            "14350117",
+            "14350123",
+            "14350152",
+            "14350169",
+            "14350175",
+            "14350181",
+            "16488392",
+            "16666913",
+            "16666942",
+            "16769903",
+            "16804410",
+            "16804427",
+            "16804433",
+            "16814526",
+            "16879081",
+            "16879098",
+            "18458478",
+            "18458484",
+            "18458490",
+            "18458509",
+            "18676206",
+            "18875070",
+            "18875087",
+            "19117897",
+            "19281898",
+            "19300466",
+            "19300472",
+            "19382145",
+            "19387220",
+            "19387237",
+            "19462246",
+            "19462252",
+            "19554528",
+            "19554534",
+            "19859630",
+            "19859676",
+            "19889200"
+          ],
+          "zvt_best": "Omalizumab, in Kombination mit H1-Antihistaminika der 2. Generation",
+          "zn_ausmass": "Kein Zusatznutzen belegt",
+          "zn_wahrscheinlichkeit": null,
+          "zn_text": "Ausmaß und Wahrscheinlichkeit des Zusatznutzens von  Dupilumab gegenüber: der zweckmäßigen Vergleichstherapie: Ein Zusatznutzen ist nicht belegt.",
+          "endpunkte": {
+            "mortalitaet": {
+              "effekt": "Ø",
+              "beschreibung": "Es liegen keine Daten vor."
+            },
+            "morbiditaet": {
+              "effekt": "Ø",
+              "beschreibung": "Es liegen keine Daten vor."
+            },
+            "lebensqualitaet": {
+              "effekt": "Ø",
+              "beschreibung": "Es liegen keine Daten vor."
+            },
+            "ue": {
+              "effekt": "Ø",
+              "beschreibung": "Es liegen keine Daten vor."
+            }
+          },
+          "quelle_url": "https://www.g-ba.de/bewertungsverfahren/nutzenbewertung/1341/"
+        }
+      ]
+    },
+    {
+      "id_be": "1382",
+      "id_be_akz": "2026-05-15-D-1329",
+      "url": "https://www.g-ba.de/bewertungsverfahren/nutzenbewertung/1343/",
+      "handelsname": "Vyloy",
+      "pharmazeutischer_unternehmer": "Astellas Pharma GmbH",
+      "therapeutisches_gebiet_text": "Adenokarzinom des Magens oder des gastroösophagealen Übergangs (onkologische Erkrankungen)",
+      "therapiegebiet": "onkologische Erkrankungen",
+      "therapiegebiet_atc": "Onkologie",
+      "orphan_drug": true,
+      "atmp": false,
+      "reg_status": "Beschluss_reg",
+      "bewertungstyp": "Neubewertung Umsatzgrenze",
+      "patientengruppen": [
+        {
+          "pat_gr_id": "2425",
+          "wirkstoff_inn": "Zolbetuximab",
+          "wirkstoff_kombination": "Capecitabin und Oxaliplatin (CAPOX)",
+          "datum_beschluss": "2026-11-05",
+          "datum_befristung_bis": null,
+          "bewertungstyp": "Neubewertung Umsatzgrenze",
+          "bewertung_anlass_satz": "Bei der vorliegenden Bewertung handelt es sich um die erneute Nutzenbewertung des Wirkstoffes Zolbetuximab aufgrund der Überschreitung der 30 Mio. Euro Umsatzgrenze.",
+          "patientengruppe": "Erwachsene mit einem lokal fortgeschrittenen inoperablen oder metastasierten HER2-negativen Adenokarzinom des Magens oder des gastroösophagealen Übergangs (GEJ) mit Claudin (CLDN) 18.2-positiven Tumoren mit einer PD-L1-Expression von ≥ 1 (Combined Positive Score; CPS); Erstlinientherapie",
+          "awg_kurz": "Die Verschlagwortung zum Anwendungsgebiet des Beschlusses wird zu einem späteren Zeitpunkt ausgewiesen.",
+          "awg_beschluss": "Vyloy ist in Kombination mit fluoropyrimidin- und platinhaltiger Chemotherapie zur Erstlinienbehandlung von erwachsenen Patienten mit lokal fortgeschrittenem inoperablem oder metastasiertem HER2-negativem Adenokarzinom des Magens oder des gastroösophagealen Übergangs (gastro-oesophageal junction, GEJ) angezeigt, deren Tumore Claudin (CLDN) 18.2 positiv sind.",
+          "icd_codes": [
+            {
+              "code": "C16.0",
+              "name": "Bösartige Neubildung: Kardia"
+            },
+            {
+              "code": "C16.1",
+              "name": "Bösartige Neubildung: Fundus ventriculi"
+            },
+            {
+              "code": "C16.2",
+              "name": "Bösartige Neubildung: Corpus ventriculi"
+            },
+            {
+              "code": "C16.3",
+              "name": "Bösartige Neubildung: Antrum pyloricum"
+            },
+            {
+              "code": "C16.4",
+              "name": "Bösartige Neubildung: Pylorus"
+            },
+            {
+              "code": "C16.5",
+              "name": "Bösartige Neubildung: Kleine Kurvatur des Magens, nicht näher bezeichnet"
+            },
+            {
+              "code": "C16.6",
+              "name": "Bösartige Neubildung: Große Kurvatur des Magens, nicht näher bezeichnet"
+            },
+            {
+              "code": "C16.8",
+              "name": "Bösartige Neubildung: Magen, mehrere Teilbereiche überlappend"
+            },
+            {
+              "code": "C16.9",
+              "name": "Bösartige Neubildung: Magen, nicht näher bezeichnet"
+            }
+          ],
+          "atc_codes": [
+            "L01FX31"
+          ],
+          "pzn": [
+            "19294197",
+            "19294205",
+            "19799081"
+          ],
+          "zvt_best": "- Nivolumab in Kombination mit fluoropyrimidin- und platin-basierter Kombinationschemotherapie (nur bei Tumoren mit PD-L1-Expression (CPS) ≥ 5)\noder\n- Pembrolizumab in Kombination mit fluoropyrimidin- und platin-basierter Kombinationschemotherapie",
+          "zn_ausmass": "Kein Zusatznutzen belegt",
+          "zn_wahrscheinlichkeit": null,
+          "zn_text": "Ausmaß und Wahrscheinlichkeit des Zusatznutzens von Zolbetuximab in Kombination mit Capecitabin und Oxaliplatin (CAPOX) gegenüber zweckmäßigen Vergleichstherapie Ein Zusatznutzen ist nicht belegt.",
+          "endpunkte": {
+            "mortalitaet": {
+              "effekt": "Ø",
+              "beschreibung": "Es liegen keine Daten vor."
+            },
+            "morbiditaet": {
+              "effekt": "Ø",
+              "beschreibung": "Es liegen keine Daten vor."
+            },
+            "lebensqualitaet": {
+              "effekt": "Ø",
+              "beschreibung": "Es liegen keine Daten vor."
+            },
+            "ue": {
+              "effekt": "Ø",
+              "beschreibung": "Es liegen keine Daten vor."
+            }
+          },
+          "quelle_url": "https://www.g-ba.de/bewertungsverfahren/nutzenbewertung/1343/"
+        },
+        {
+          "pat_gr_id": "2426",
+          "wirkstoff_inn": "Zolbetuximab",
+          "wirkstoff_kombination": "Capecitabin und Oxaliplatin (CAPOX)",
+          "datum_beschluss": "2026-11-05",
+          "datum_befristung_bis": null,
+          "bewertungstyp": "Neubewertung Umsatzgrenze",
+          "bewertung_anlass_satz": "Bei der vorliegenden Bewertung handelt es sich um die erneute Nutzenbewertung des Wirkstoffes Zolbetuximab aufgrund der Überschreitung der 30 Mio. Euro Umsatzgrenze.",
+          "patientengruppe": "Erwachsene mit einem lokal fortgeschrittenen inoperablen oder metastasierten HER2-negativen Adenokarzinom des Magens oder des gastroösophagealen Übergangs (GEJ) mit Claudin (CLDN) 18.2-positiven Tumoren mit einer PD-L1-Expression von < 1 (Combined Positive Score; CPS); Erstlinientherapie",
+          "awg_kurz": "Die Verschlagwortung zum Anwendungsgebiet des Beschlusses wird zu einem späteren Zeitpunkt ausgewiesen.",
+          "awg_beschluss": "Vyloy ist in Kombination mit fluoropyrimidin- und platinhaltiger Chemotherapie zur Erstlinienbehandlung von erwachsenen Patienten mit lokal fortgeschrittenem inoperablem oder metastasiertem HER2-negativem Adenokarzinom des Magens oder des gastroösophagealen Übergangs (gastro-oesophageal junction, GEJ) angezeigt, deren Tumore Claudin (CLDN) 18.2 positiv sind.",
+          "icd_codes": [
+            {
+              "code": "C16.0",
+              "name": "Bösartige Neubildung: Kardia"
+            },
+            {
+              "code": "C16.1",
+              "name": "Bösartige Neubildung: Fundus ventriculi"
+            },
+            {
+              "code": "C16.2",
+              "name": "Bösartige Neubildung: Corpus ventriculi"
+            },
+            {
+              "code": "C16.3",
+              "name": "Bösartige Neubildung: Antrum pyloricum"
+            },
+            {
+              "code": "C16.4",
+              "name": "Bösartige Neubildung: Pylorus"
+            },
+            {
+              "code": "C16.5",
+              "name": "Bösartige Neubildung: Kleine Kurvatur des Magens, nicht näher bezeichnet"
+            },
+            {
+              "code": "C16.6",
+              "name": "Bösartige Neubildung: Große Kurvatur des Magens, nicht näher bezeichnet"
+            },
+            {
+              "code": "C16.8",
+              "name": "Bösartige Neubildung: Magen, mehrere Teilbereiche überlappend"
+            },
+            {
+              "code": "C16.9",
+              "name": "Bösartige Neubildung: Magen, nicht näher bezeichnet"
+            }
+          ],
+          "atc_codes": [
+            "L01FX31"
+          ],
+          "pzn": [
+            "19294197",
+            "19294205",
+            "19799081"
+          ],
+          "zvt_best": "- Cisplatin + Capecitabin\noder\n- Oxaliplatin + Capecitabin\noder\n- Cisplatin + S-1 (Tegafur/Gimeracil/Oteracil)\noder\n- Cisplatin + 5-Fluorouracil (nur für Patientinnen und Patienten mit Adenokarzinom des Ösophagus)\noder\n- Cisplatin + 5-Fluorouracil + Folinsäure (nur für Patientinnen und Patienten mit Adenokarzinom des Ösophagus)\noder\n- Epirubicin + Cisplatin + Capecitabin\noder\n- Epirubicin + Cisplatin + 5-Fluorouracil\noder\n- Epirubicin + Oxaliplatin + Capecitabin\noder\n- Docetaxel + Cisplatin + 5-Fluorouracil\noder\n- 5-Fluorouracil + Oxaliplatin + Epirubicin (nur für Patientinnen und Patienten mit Adenokarzinom des Ösophagus)",
+          "zn_ausmass": "Gering",
+          "zn_wahrscheinlichkeit": "Anhaltspunkt",
+          "zn_text": "Ausmaß und Wahrscheinlichkeit des Zusatznutzens von Zolbetuximab in Kombination mit Capecitabin und Oxaliplatin (CAPOX) gegenüber CAPOX Anhaltspunkt für einen geringen Zusatznutzen.",
+          "endpunkte": {
+            "mortalitaet": {
+              "effekt": "↑",
+              "beschreibung": "Vorteil im Gesamtüberleben."
+            },
+            "morbiditaet": {
+              "effekt": "↔",
+              "beschreibung": "Keine für die Nutzenbewertung relevanten Unterschiede."
+            },
+            "lebensqualitaet": {
+              "effekt": "↔",
+              "beschreibung": "Keine für die Nutzenbewertung relevanten Unterschiede."
+            },
+            "ue": {
+              "effekt": "↔",
+              "beschreibung": "Keine für die Nutzenbewertung relevanten Unterschiede."
+            }
+          },
+          "quelle_url": "https://www.g-ba.de/bewertungsverfahren/nutzenbewertung/1343/"
         }
       ]
     }
